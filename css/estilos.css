@@ -1,0 +1,6387 @@
+.work-sans- {
+  font-family: "Work Sans", sans-serif;
+  font-weight: 200 ;
+  font-style: normal;
+}
+
+.staatliches-regular {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }  
+
+  :root {
+    --color-base: black;
+    --color-base2: #FCE801;
+    --color-secundario1:#1232CA;
+    --color-secundario2:#3E967E;
+    --color-secundario3:#FF5800;
+    --color-secundario4:#6892FE;
+    --color-secundario5:#BBC2C8;
+    --color-secundario6:#444444;
+    --color-secundario7:white;
+    --fuente-base: Helvetica;
+}
+
+/* CSS DE CONTENIDO PARA CELULAR - TIENDAS - Gaby - inicio */
+
+body {
+    margin: 0;
+    padding: 0;
+}
+  
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+
+.contenedor{
+    width: 95%;
+    margin: auto;
+}
+
+/* inicio de ESTILOS HEADER (CELULAR)*/
+.cabezote {
+    background-color: black;
+    padding: 25px 0 20px;
+    align-items: center;
+}
+
+.contenedor_header {
+    width: 95%;
+    margin: auto;
+}
+
+.contenedor {
+    width: 95%;
+    margin: auto;
+}
+
+.logo {
+    width: 190px;
+    margin: auto;
+    position: relative;
+    justify-content: center;
+    left: -5px;
+    right: -5px;
+}
+
+.logo img {
+    width: 100%;
+}
+
+.barras img{
+    display: block;
+    position: absolute;
+    left: 35px;
+    top: 32px;
+}
+
+.carrito img{
+    display: block;
+    position: absolute;
+    right: 35px;
+    top: 32px;
+}
+
+.buscar img{
+    display: none;
+}
+
+.bmenu ul {
+    background-color: #FCE801;
+    width: 105%;
+    margin-left: -2.5%;
+    padding-top: -5%;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+
+.bmenu ul li {
+    text-align: left;
+    border-bottom: 1px solid black;
+    padding: 25px 0 20px 25px;
+}
+
+.bmenu ul li a {
+    font-family: "Work Sans", sans-serif;
+    font-size: 24px;
+    text-transform: capitalize;
+    font-weight: 400;
+    font-style: normal;
+    text-decoration: none;
+    color: black;
+}
+
+.bmenu ul li a.active {
+    font-weight: 800;
+    text-decoration: underline 2px; 
+}
+
+
+.dropdown {
+    overflow: hidden;
+}
+
+
+.dropdown-menu {
+    display: none;
+    position: relative;
+    top: 20px;
+}
+
+.dropdown-menu li {
+    display: block;
+    background-color: #D9D9D9;
+    margin-left: -10%;
+}
+
+.dropdown-menu li:last-child {
+    border-bottom: none;
+
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+#vermenu {
+    width: 60%;
+    margin: -2.5%;
+    position: absolute;
+    top: 115px;
+    height: 100vh;
+    transform: translateX(-100%);
+    transition: all .25s;
+    z-index: 1;
+}
+
+#vermenu.abrir-cerrar-menu {
+    transform: translateX(0);
+}
+/* fin de ESTILOS HEADER (CELULAR)*/
+
+/* inicio del footer celular */
+
+.boletin-footer {
+    background-color: #FCE801;
+    padding-bottom: 15px;
+}
+
+.boletin-footer h4 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400 ;
+    font-style: normal;
+    color: black;
+    font-size: 18px;
+    text-align: center;
+    padding: 15px 15px 0px 15px;
+}
+
+.boletin-footer p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400 ;
+    font-size: 12px;
+    font-style: normal;
+    color: black;
+    text-align: center;
+}
+
+.boletin-footer hr {
+    border: none;
+    height: 2px;
+    background: black;
+    width: 10em;
+    margin-top: -5px;
+    margin-bottom: 22px;
+}
+
+.boletin-footer a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-family: "Work Sans", sans-serif;
+    padding: 5px 12px;
+    margin-left: 165px;
+    display: table;
+    text-align: center;
+    border-radius: 8px;
+    border: solid black 2px;
+    font-size: 14px;
+}
+
+.logos-footer {
+    background-color: #CECECE;
+    padding: 20px 0px 20px 15px;
+}
+
+.logo-principal-footer {
+    padding-bottom: 10px;
+}
+
+.textos-footer {
+    background-color: #CECECE;
+    padding-bottom: 10px;
+    margin-top: -24px;
+}
+
+.info-footer {
+    margin-bottom: -10px;
+    margin-left: 15px;
+}
+
+.nosotros-footer {
+    margin-bottom: -10px;
+    margin-left: 15px;
+}
+
+.contactanos-footer {
+    margin-left: 15px;
+}
+
+.textos-footer h4 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400 ;
+    font-style: normal;
+    color: black;
+    font-size: 18px;
+    text-align: left;
+    padding: 15px 15px 0px 5px;
+}
+
+.textos-footer p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400 ;
+    font-size: 12px;
+    font-style: normal;
+    color: black;
+    text-align: left;
+    padding: 0 0 0 5px;
+}
+
+.textos-footer a {
+    text-decoration: none;
+}
+
+.privacidad-footer {
+    background-color: #CECECE;
+    padding-bottom: 10px;
+}
+
+.terminos-footer h4 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400 ;
+    font-style: normal;
+    color: rgb(71, 70, 70);
+    font-size: 18px;
+    text-align: center;
+    padding: 0px 50px 0px 50px;
+    margin-bottom: -3px;
+}
+
+.terminos-footer p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400 ;
+    font-size: 9px;
+    font-style: italic;
+    color: rgb(93, 91, 91);
+    text-align: center;
+    padding: 0 50px 0 50px;
+}
+
+.privacidad-footer hr {
+    border: none;
+    height: 0.5px;
+    background: rgb(102, 99, 99);
+    width: 20em;
+    margin-top: -5px;
+    margin-bottom: 22px;
+}
+
+/* fin del footer celular */
+
+.banner-inicial {
+    background-color: #3E967E;
+    justify-content: center;
+}
+
+.texto-banner-inicial {
+    padding: 3px 4px;
+    margin: 0px 80px;
+    line-height: 25%;
+}
+
+.banner-inicial h1 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+    font-style: normal;
+    color: white;
+    letter-spacing: 5px;
+    text-align: center;
+}
+
+.banner-inicial h2 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 100;
+    font-size: 28px;
+    font-style: normal;
+    color: white;
+    letter-spacing: 8px;
+    text-align: center;
+}
+
+.slider {
+    margin-bottom: 20px
+}
+
+.slider img {
+    width: 100%;
+}
+
+.texto-tiendas {
+    margin-left: 25px;
+    justify-content: center;
+    
+}
+
+.titulo-tiendas {
+    margin-bottom: -25px;
+}
+
+.slider h2 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 500 ;
+    font-style: normal;
+    color: #3E967E;
+    font-size: 28px;
+    margin-bottom: 30px;
+    margin-top: 15px;
+}
+
+.slider h3 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300 ;
+    font-style: normal;
+    font-size: 18px;
+    color: #3E967E;
+}
+
+.slider p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300 ;
+    font-size: 12px;
+    font-style: normal;
+    color: #DD580B;
+    margin-top: -10px;
+}
+
+.slider a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-family: "Work Sans", sans-serif;
+    font-style: normal;
+    background-color: #F9EE04;
+    padding: 6px 12px;
+    margin-left: 0px;
+    display: table;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 -1px 2px black;
+    border-radius: 4px;
+}
+
+.banner-actividad {
+    margin-bottom: -4px;
+}
+
+.banner-actividad img {
+width: 100%;
+padding: 0px;
+}
+
+.banner-actividad h3 {
+    position: absolute;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 100;
+    font-size: 18px;
+    letter-spacing: 4px;
+    margin-top: 40px;
+    padding: 0 65px;
+    text-align: center;
+    color: white;  
+    width: 100%;  
+}
+
+.act-tiendas {
+    margin-bottom: -25px;
+}
+
+.saju-exp-act{
+    width: 100%;
+    padding: 25px;
+    margin-top: 0px;
+    align-items: center;
+    background-size: cover;
+    background-position: 2% 100%;
+    background-repeat: no-repeat;
+    object-fit: contain;
+    background-image: url(../images/marconegrogafas.jpg);
+}
+
+.multi-act {
+    width: 100%;
+    padding: 25px;
+    margin-top: 0px;
+    align-items: center;
+    background-size: cover;
+    background-position: 100% 75%;
+    background-repeat: no-repeat;
+    object-fit: contain;
+    background-image: url(../images/gafasverdes_manosnaranjas.jpg);
+}
+
+.act-tiendas h3 {
+    position: relative;
+    margin-top: 110px;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 500 ;
+    font-size: 20px;
+    font-style: normal;
+    color: white;
+}
+
+.act-tiendas a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-family: "Work Sans", sans-serif;   
+    background-color: #F9EE04;
+    padding: 5px 12px;
+    margin:  0px;
+    display: table;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 -1px 2px black;
+}
+
+.banner-prod {
+    width: 100%;
+    padding: 35px;
+    margin-top: 25px;
+    margin-bottom: -15px;
+    align-items: center;
+    background-size: cover;
+    background-position: 10% 65%;
+    background-repeat: no-repeat;
+    object-fit: contain;
+    background-image: url(../images/fotografia_gafasmarcoredondonegro_.jpg); 
+}
+
+.banner-prod a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-family: "Work Sans", sans-serif;   
+    background-color: #F9EE04;
+    padding: 5px 12px;
+    margin:  0px;
+    margin-left: -8px;
+    display: table;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 -1px 2px black;
+}
+
+.tiendas-aliadas {
+    margin-bottom: -55px;
+}
+
+.mapa-tiendas {
+    display: flex;
+    justify-content: left;
+    margin-left: 18px;
+    height: 200px;
+}
+
+.texto-tiendas-aliadas h3 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 500 ;
+    font-size: 28px;
+    font-style: normal;
+    color: #3E967E;
+    text-align: center;
+}
+
+.texto-tiendas-aliadas p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300 ;
+    font-size: 12px;
+    font-style: normal;
+    color: #3E967E;
+    margin-top: -15px;
+    margin-bottom: 18px;
+    padding: 0 45px;
+    text-align: center;
+}
+
+.titulo-tiendas-aliadas {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300 ;
+    font-size: 15px;
+    font-style: normal;
+    color: #DD580B;
+    text-align: center;
+}
+
+.tiendas-aliadas-op {
+    display: flex;
+    justify-content: space-around;
+}
+
+.tiendas-op1 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300 ;
+    font-size: 12px;
+    font-style: normal;
+    color: #DD580B;
+    margin-top: -15px;
+    margin-bottom: 18px;
+    margin-left: 40px;
+}
+
+.tiendas-op2 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300 ;
+    font-size: 12px;
+    font-style: normal;
+    color: #DD580B;
+    margin-top: -15px;
+    margin-bottom: 18px;
+    margin-left: 38px;
+    margin-right: 30px;
+}
+
+.tiendas-aliadas-op a {
+    text-decoration: none;
+    color: #DD580B;
+}
+
+.banner-vender-tiendas {
+    margin-top: 40px;
+    margin-bottom: -20px;
+}
+
+.banner-vender-tiendas img {
+        width: 100%;
+        padding: 0px;
+        margin-bottom: -8px;
+    }
+
+.banner-vender-tiendas h3 {
+    position: absolute;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 100;
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 4px;
+    text-align: left;
+    margin-left: 60px;
+    margin-top: 35px;
+}
+
+.banner-vender .tiendas a {
+text-decoration: none;
+}
+
+.banner-prod h2 {
+    visibility: hidden;
+}
+
+
+/* CSS DE CONTENIDO PARA TABLETA - TIENDAS Gaby - inicio */
+
+@media screen and (min-width: 768px) {
+
+
+/* inicio de ESTILOS HEADER (TABLETA)*/
+.cabezote {
+    background-color: black;
+    padding: 25px 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.contenedor_header {
+    width: 95%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contenedor {
+    width: 95%;
+    margin: auto;
+}
+
+.logo {
+    width: 160px;
+    margin: 0 auto auto 10px;
+    position: relative;
+    justify-content: left;
+    display: flex;
+}
+
+.logo img {
+    width: 100%;
+}
+
+.carrito img{
+    width: 40px;
+    display: block;
+    position: absolute;
+    right: 35px;
+    top: 33px;
+}
+
+.buscar img{
+    width: 39px;
+    display: block;
+    position: absolute;
+    right: 85px;
+    top: 33px;
+}
+
+.barras {
+    visibility: hidden;
+}
+
+#vermenu {
+    position: relative;
+    height: auto;
+    display: flex;
+    transform: none;
+    float: left;
+    transition: none;
+    top: -3px;
+    background: none;
+    margin-left: -27%;
+}
+
+#vermenu.abrir-cerrar-menu {
+    visibility: hidden;
+}
+
+.bmenu {
+    align-items: center;
+    display: flex;
+}
+
+.bmenu ul li {
+    text-align: center;
+    padding: 20px 20px 20px 20px;
+    list-style-type: none;
+    width: 100%;
+    border-bottom: none;
+}
+
+.bmenu ul li:not(last-child){
+    margin-right: 0px;
+}
+
+#vermenu > li:first-child {
+    display: none;
+  }
+
+.bmenu ul li a{
+    font-family: "Work Sans", sans-serif;
+    color: #FCE801;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+    text-align: center;
+    border-bottom: 0;
+}
+
+.dropdown {
+    overflow: visible;
+    position: relative;
+}
+
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 1;
+    color: black;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.dropdown-menu li {
+    display: block;
+    background-color: #FCE801;
+    z-index: 1;
+    position: relative;
+    height: auto;
+}
+
+.dropdown-menu li a {
+    color: black !important;
+}
+
+.dropdown-menu li:last-child {
+    border-bottom: none;
+
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+/* fin de ESTILOS HEADER (TABLETA)*/
+
+
+.contenedor {
+    width: 80%;
+}
+
+.slider {
+    margin-bottom: 20px;
+}
+
+.slider img {
+    width: 100%;
+}
+
+.banner-actividad {
+    margin-bottom: 5px;
+}
+
+.banner-actividad img {
+width: 100%;
+padding: 0px;
+}
+
+.banner-actividad h3 {
+    position: absolute;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 100;
+    font-size: 25px;
+    letter-spacing: 4px;
+    margin-top: 88px;
+    padding: 0 65px;
+    text-align: center;
+    color: white;  
+    width: 100%;  
+}
+
+.act-tiendas h3 {
+    color: #3E967E;
+}
+
+.multi-act {
+        width: 100%;
+        padding: 25px;
+        margin-top: 8px;
+        align-items: center;
+        background-size: cover;
+        background-position: 100% 60%;
+        background-repeat: no-repeat;
+        object-fit: contain;
+        background-image: url(../images/gafasverdes_manosnaranjas.jpg);
+    }
+
+.banner-prod {
+        width: 100%;
+        padding: 65px;
+        margin-top: 40px;
+        margin-bottom: -15px;
+        align-items: center;
+        background-size: cover;
+        background-position: 10% 62%;
+        background-repeat: no-repeat;
+        object-fit: contain;
+        background-image: url(../images/fotografia_gafasmarcoredondonegro_.jpg);
+    }
+
+    .banner-prod a {
+        color: rgb(0, 0, 0);
+        text-decoration: none;
+        font-family: "Work Sans", sans-serif;   
+        background-color: #F9EE04;
+        padding: 5px 12px;
+        margin-left: 280px;
+        display: table;
+        text-align: center;
+        border-radius: 8px;
+        box-shadow: 0 -1px 2px black;
+    }
+
+    .texto-tiendas-aliadas h3 {
+        font-size: 30px;
+    }
+    
+    .texto-tiendas-aliadas p {
+        font-size: 18px;
+    }
+
+    .mapa-tiendas {
+        justify-content: center;
+        width: 800px;
+        margin-left: -100px;
+    }
+
+    .titulo-tiendas-aliadas {
+        font-size: 20px;
+    }
+
+    .tiendas-op1 {
+        font-size: 16px;
+    }
+    
+    .tiendas-op2 {
+
+        font-size: 16px;
+        margin-bottom: 18px;
+        margin-left: 0px;
+    }
+    
+    .banner-vender-tiendas h3 {
+        position: absolute;
+        font-size: 25px;
+        margin-left: 100px;
+        margin-top: 75px;
+    }
+
+/* INICIO DEL FOOTER TABLETA */
+
+.boletin-footer {
+    background-color: #FCE801;
+    padding-bottom: 15px;
+    display: flex;
+}
+
+.boletin-footer h4 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400 ;
+    font-style: normal;
+    color: black;
+    font-size: 18px;
+    text-align: left;
+    padding: 15px 55px 0px 25px;
+}
+
+.boletin-footer p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400 ;
+    font-size: 14px;
+    font-style: normal;
+    color: black;
+    text-align: left;
+    padding: 30px 10px 0px 2px;
+}
+
+.boletin-footer hr {
+    visibility: hidden;
+    border: none;
+    height: 2px;
+    background: black;
+    width: 10em;
+    margin-top: 80px;
+}
+
+.boletin-footer a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-family: "Work Sans", sans-serif;
+    padding: 8px 12px;
+    margin-right: 25px;
+    margin-top: 50px;
+    margin-bottom: 45px;
+    display: table;
+    text-align: center;
+    border-radius: 8px;
+    border: solid black 2px;
+    font-size: 14px;
+}
+
+.footer-division {
+    display: flex;
+}
+
+.logos-footer {
+    background-color: #CECECE;
+    padding: 40px 30px 20px 25px;
+}
+
+.logo-principal-footer {
+    padding-bottom: 10px;
+    padding-left: 35px;
+}
+
+.logos-complementarios {
+    padding-right: 45px;
+    padding-left: 10px;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+}
+
+.textos-footer {
+    background-color: #CECECE;
+    padding-bottom: 10px;
+    margin-top: 0px;
+    padding-top: 10px;
+    display: flex;
+}
+
+.info-footer {
+    margin-bottom: -10px;
+    margin-left: 5px;
+    margin-right: 10px;
+}
+
+.nosotros-footer {
+    margin-bottom: -10px;
+    margin-right: 28px;
+}
+
+.contactanos-footer {
+    margin-left: 10px;
+    margin-right: 70px;
+}
+
+.textos-footer h4 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400 ;
+    font-style: normal;
+    color: black;
+    font-size: 18px;
+    text-align: left;
+    padding: 15px 15px 0px 5px;
+}
+
+.textos-footer p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400 ;
+    font-size: 12px;
+    font-style: normal;
+    color: black;
+    text-align: left;
+    padding: 0 0 0 5px;
+}
+
+.privacidad-footer {
+    background-color: #CECECE;
+    padding-bottom: 10px;
+}
+
+.terminos-footer h4 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400 ;
+    font-style: normal;
+    color: rgb(71, 70, 70);
+    font-size: 16px;
+    text-align: center;
+    padding: 0px 50px 0px 50px;
+    margin-bottom: -3px;
+}
+
+.terminos-footer p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400 ;
+    font-size: 9px;
+    font-style: italic;
+    color: rgb(93, 91, 91);
+    text-align: center;
+    padding: 0 50px 0 50px;
+}
+
+.privacidad-footer hr {
+    border: none;
+    height: 0.5px;
+    background: rgb(102, 99, 99);
+    width: 25em;
+    margin-top: -5px;
+    margin-bottom: 22px;
+}
+
+}
+
+/* CSS DE CONTENIDO PARA COMPUTADOR - TIENDAS -Gaby - inicio */
+
+@media screen and (min-width: 1440px) {
+
+/* inicio de ESTILOS HEADER (COMPUTADOR)*/
+.cabezote {
+    padding: 45px 0 40px;
+}
+
+.logo img{
+    width: 270px;
+}
+
+.carrito img{
+    width: 80px;
+    right: 35px;
+    top: 55px;
+}
+
+.buscar img{
+    width: 80px;
+    right: 130px;
+    top: 55px;
+}
+
+.bmenu ul li a{
+    font-family: "Work Sans", sans-serif;
+    color: #FCE801;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 20px;
+    text-align: center;
+    border-bottom: 0;
+}
+
+#vermenu {
+    margin-left: -55%;
+}
+
+.bmenu ul li:hover .dropdown-menu {
+    display: block; 
+}
+/* fin de ESTILOS HEADER (COMPUTADOR)*/
+
+
+    .contenedor{
+        width: 70%;
+    }
+
+    .texto-banner-inicial {
+        padding: 3px 4px;
+        margin: 0px 200px;
+        line-height: 25%;
+    }
+    
+    .banner-inicial h1 {
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-size: 50px;
+        font-style: normal;
+        color: white;
+        letter-spacing: 8px;
+        text-align: center;
+    }
+    
+    .banner-inicial h2 {
+        font-family: "Staatliches", sans-serif;
+        font-weight: 100;
+        font-size: 45px;
+        font-style: normal;
+        color: white;
+        letter-spacing: 8px;
+        text-align: center;
+    }
+
+    .hero {
+        max-height: 20%;
+    }
+
+    .hero .slider h2 {
+        margin-top: 25px;
+        margin-bottom: 40px;
+        font-size: 55px;
+    }
+    
+    .slider h3 {
+        font-size: 22px;
+    }
+    
+    .slider p {
+        font-size: 18px;
+        margin-bottom: 25px;
+    }
+
+
+    .banner-actividad h3 {
+            font-size: 45px;
+            margin-top: 160px;
+        }
+
+    .act-tiendas {
+            display: flex;
+            justify-content: space-between;
+            padding: 25px 40px;
+        }
+
+    .act-tiendas h3 {
+           padding-top: 120px;
+        }
+
+    .saju-exp-act h3 {
+            padding-top: 200px;
+            margin-top: 300px;
+            margin-bottom: 10px;
+            font-size: 35px;
+        }
+
+    .multi-act h3 {
+            padding-top: 200px;
+            margin-top: 300px;
+            margin-bottom: 10px;
+            font-size: 35px;
+        }
+
+    .act-tiendas .saju-exp-act{
+            width: 100%;
+            padding: 25px;
+            margin-top: 8px;
+            margin-right: 25px;
+            align-items: center;
+            background-size: cover;
+            background-position: 2% 109%;
+            border-radius: 15px;
+        }
+
+        .multi-act {
+            border-radius: 15px;
+        }
+
+        .banner-prod {
+            width: 100%;
+            padding: 150px;
+            margin-top: 40px;
+            margin-bottom: -15px;
+            align-items: center;
+            background-size: cover;
+            background-position: 10% 62%;
+            background-repeat: no-repeat;
+            object-fit: contain;
+            background-image: url(../images/fotografia_gafasmarcoredondonegro_.jpg);
+        }
+    
+        .banner-prod a {
+            color: rgb(0, 0, 0);
+            text-decoration: none;
+            font-family: "Work Sans", sans-serif;   
+            background-color: #F9EE04;
+            padding: 5px 12px;
+            margin-left: 500px;
+            display: table;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 -1px 2px black;
+            font-size: 20px;
+        }
+    
+        .texto-tiendas-aliadas h3 {
+            font-size: 40px;
+            margin-top: 80px;
+        }
+        
+        .texto-tiendas-aliadas p {
+            font-size: 30px;
+            padding-bottom: 20px;
+        }
+
+        .mapa-tiendas {
+            margin-bottom: 170px;
+            margin-left: 120px;
+            margin-top: 50px;
+        }
+
+    
+        .mapa-tiendas iframe {
+            width: 1440px;
+            height: 300px;
+        }
+    
+        .titulo-tiendas-aliadas {
+            font-size: 30px;
+            padding-top: 0px;
+
+        }
+
+        .tiendas-aliadas-op{
+            margin-bottom: 100px;
+        }
+    
+        .tiendas-op1 {
+            font-size: 28px;
+        }
+        
+        .tiendas-op2 {
+    
+            font-size: 28px;
+            margin-bottom: 18px;
+            margin-left: 0px;
+        }
+        
+        .banner-vender-tiendas h3 {
+            position: absolute;
+            font-size: 45px;
+            margin-left: 200px;
+            margin-top: 140px;
+        }
+    
+
+    .hero a:hover {
+        color: #F9EE04;
+        text-decoration: none;
+        font-family: "Work Sans", sans-serif;   
+        background-color: #000000;
+        padding: 5px 12px;
+        margin:  0px;
+        margin-left: 8px;
+        display: table;
+        text-align: center;
+        border-radius: 8px;
+        box-shadow: 0 -1px 2px black;
+    }
+
+    .act-tiendas a:hover {
+        background-color: #000000;
+        color: #F9EE04;
+        box-shadow: 1px -1px 2px black;
+        margin-left: 10px;
+      }
+      
+    .banner-prod a:hover {
+        background-color: #000000;
+        color: #F9EE04;
+        box-shadow: 1px -1px 2px black;
+        margin-left: 500px;
+    }
+
+/* INICIO DEL FOOTER - COMPUTADOR */
+
+.boletin-footer {
+    background-color: #FCE801;
+    padding-bottom: 15px;
+    display: flex;
+}
+
+.boletin-footer h4 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400 ;
+    font-style: normal;
+    color: black;
+    font-size: 25px;
+    text-align: left;
+    padding: 30px 55px 0px 50px;
+}
+
+.boletin-footer p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400 ;
+    font-size: 18px;
+    font-style: normal;
+    color: black;
+    text-align: left;
+    padding: 50px 0px 0px 30px;
+}
+
+.boletin-footer hr {
+    visibility: hidden;
+}
+
+.boletin-footer a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-family: "Work Sans", sans-serif;
+    padding: 10px 12px;
+    margin-right: 80px;
+    margin-top: 70px;
+    margin-bottom: 45px;
+    display: table;
+    text-align: center;
+    border-radius: 8px;
+    border: solid black 2px;
+    font-size: 14px;
+}
+
+.footer-division {
+    display: flex;
+    background-color: #CECECE;
+    padding: 10px 0px 35px 0px;
+}
+
+.logos-footer {
+    background-color: #CECECE;
+    padding: 80px 100px 20px 100px;
+}
+
+
+.logo-principal-footer {
+    padding-bottom: 10px;
+    padding-left: 40px;
+}
+
+.logos-complementarios {
+    padding-right: 45px;
+    padding-left: 10px;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+}
+
+.logos-complementarios a {
+    padding-right: 5px;
+    padding-left: 2px;
+    display: flex;
+    justify-content: space-around;
+    padding: 2px;
+}
+
+
+.logos-complementarios a:hover {
+    margin-left: 5px;
+    margin-right: 5px;
+    display: flex;
+    justify-content: space-around;
+    padding: 2px;
+
+}
+
+.textos-footer {
+    background-color: #CECECE;
+    padding-bottom: 10px;
+    margin-top: 0px;
+    padding-top: 10px;
+    display: flex;
+}
+
+.info-footer {
+    margin-bottom: -10px;
+    margin-left: 5px;
+    margin-right: 60px;
+}
+
+.nosotros-footer {
+    margin-bottom: -10px;
+    margin-right: 80px;
+}
+
+.contactanos-footer {
+    margin-left: 10px;
+    margin-right: 70px;
+}
+
+.textos-footer h4 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400 ;
+    font-style: normal;
+    color: black;
+    font-size: 25px;
+    text-align: left;
+    padding: 15px 15px 0px 5px;
+}
+
+.textos-footer p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400 ;
+    font-size: 18px;
+    font-style: normal;
+    color: black;
+    text-align: left;
+    padding: 0 0px 0 5px;
+}
+
+.privacidad-footer {
+    background-color: #CECECE;
+    padding-bottom: 10px;
+}
+
+.terminos-footer h4 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400 ;
+    font-style: normal;
+    color: rgb(71, 70, 70);
+    font-size: 22px;
+    text-align: center;
+    padding: 0px 50px 0px 50px;
+    margin-bottom: -3px;
+}
+
+.terminos-footer p {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400 ;
+    font-size: 16px;
+    font-style: italic;
+    color: rgb(93, 91, 91);
+    text-align: center;
+    padding: 0 50px 0 50px;
+}
+
+.privacidad-footer hr {
+    visibility: hidden;
+}
+
+}
+
+/* CSS DE CONTENIDO PARA CELULAR - GARANTÍAS - Gaby - inicio */
+
+.sec-arreglar h2 {
+    visibility: hidden;
+}
+
+.banner-inicial-gar {
+    background-color: #6892FE;
+    justify-content: center;
+}
+
+.banner-inicial-gar h1 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+    font-style: normal;
+    color: white;
+    letter-spacing: 5px;
+    text-align: center;
+}
+
+.banner-inicial-gar h2 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 100;
+    font-size: 28px;
+    font-style: normal;
+    color: white;
+    letter-spacing: 8px;
+    text-align: center;
+}
+
+.banner-dias-garantia {
+        margin-bottom: 0px;
+        
+    }
+    
+.banner-dias-garantia img {
+    width: 100%;
+    padding: 0px;
+    }
+    
+.banner-dias-garantia h3 {
+        position: absolute;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 100;
+        font-size: 18px;
+        letter-spacing: 4px;
+        margin-top: 15px;
+        margin-left: 5px;
+        padding: 0 20px;
+        text-align: left;
+        color: white;  
+    }
+
+.banner-dias-garantia h4 {
+    position: absolute;
+        font-family: "Work Sans", sans-serif;
+        font-weight: 300;
+        font-size: 16px;
+        font-style: normal;
+        color: white;
+        text-align: left;
+        margin-top: 42px;
+        margin-left: 25px;
+    }
+
+.banner-dias-garantia p {
+    position: absolute;
+        font-family: "Work Sans", sans-serif;
+        font-weight: 500;
+        font-size: 12px;
+        font-style: normal;
+        color: white;
+        text-align: left;
+        margin-left: 25px;
+        margin-top: 70px;
+    }
+    
+.imagen-arreglar img {
+        display: block;
+        justify-content:center;
+        object-fit: contain;
+        width: 100%;
+        margin-top: -5px;
+     }
+
+.sec-arreglar .contenedor{
+    width: 100%;
+    margin-top: -60px;
+}
+
+.imagen-arreglar .contenedor{
+    margin: 0;
+    width: 100%;
+}
+
+    .arreglar-gafas {
+        padding-bottom: 0px;
+        margin-top: 40px;
+        margin-bottom: 55px;
+    }
+
+    .texto-arreglar h3 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 600 ;
+        font-size: 25px;
+        font-style: normal;
+        color: #0927C5;
+        text-align: left;
+        margin-left: 30px;
+        margin-right: 30px;
+        margin-bottom: -10px;
+    }
+        
+    .texto-arreglar h4 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 400 ;
+        font-size: 18px;
+        font-style: normal;
+        color: #0927C5;
+        text-align: left;
+        margin-left: 30px;
+    }
+    
+    .texto-arreglar p {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 300 ;
+        font-size: 14px;
+        font-style: normal;
+        color: #0927C5;
+        margin-top: -5px;
+        margin-bottom: 18px;
+        padding: 0 75px;
+        text-align: left;
+        margin-left: -45px;
+    }
+
+    .banner-taller {
+        width: 100%;
+        padding: 35px;
+        margin-top: 25px;
+        align-items: center;
+        background-size: cover;
+        background-position: 10% 65%;
+        background-repeat: no-repeat;
+        object-fit: contain;
+        background-image: url(../images/banner_tallerdelmono_tallercosturaconhilos.png);
+    }
+
+    .banner-taller h3 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 600 ;
+        font-size: 25px;
+        font-style: normal;
+        color: white;
+        text-align: left;
+        margin-left: -18px;
+        margin-bottom: -20px;
+        margin-top: 95px;
+        padding-top: 25px;
+        padding-bottom: 5px;
+    }
+
+    .banner-taller h4 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        font-style: normal;
+        color: white;
+        text-align: left;
+        margin-left: -18px;
+        padding-bottom: 1px;
+        padding-top: 10px;
+    }
+
+    .banner-garantias {
+        margin-top: 0px;
+        margin-bottom: -28px;
+        margin-left: -11px;
+        }
+
+    .banner-garantias h3 {
+        position: absolute;
+            font-family: "Staatliches", sans-serif;
+            font-weight: 100;
+            font-size: 20px;
+            font-style: normal;
+            color: white;
+            letter-spacing: 4px;
+            text-align: center;
+            margin-left: 80px;
+            margin-top: 45px;
+            line-height: 0.1px;
+        }
+    
+    .banner-garantias h4 {
+        position: absolute;
+            font-family: "Staatliches", sans-serif;
+            font-weight: 300;
+            font-size: 18px;
+            font-style: normal;
+            color: white;
+            text-align: center;
+            letter-spacing: 3px;
+            margin-left: 85px;
+            margin-top: 56px;
+        }
+
+/* CSS DE CONTENIDO PARA TABLETA - GARANTÍAS Gaby - inicio */
+
+@media screen and (min-width: 768px) {
+
+    .contenedor {
+        width: 80%;
+    }
+
+.banner-dias-garantia h3 {
+        position: absolute;
+        font-size: 28px;
+        margin-top: 38px;
+        margin-left: 60px;
+       
+    }
+
+.banner-dias-garantia h4 {
+    position: absolute;
+        font-size: 20px;
+        margin-top: 80px;
+        margin-left: 80px;
+    }
+
+.banner-dias-garantia p {
+    position: absolute;
+        font-size: 16px;
+        margin-left: 80px;
+        margin-top: 125px;
+    }
+
+    .imagen-arreglar img {
+        display: flex;
+        justify-content:center;
+        object-fit: fill;
+        width: 100%;
+        margin-top: -5px;
+    }
+
+    .arreglar-gafas {
+        padding-bottom: 1px;
+        padding-top: 2px;
+    }
+
+    .texto-arreglar h3 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 600 ;
+        font-size: 30px;
+        font-style: normal;
+        color: #0927C5;
+        text-align: left;
+        margin-left: 20px;
+        margin-right: 2px;
+        margin-bottom: -10px;
+    }
+
+    .texto-arreglar{
+        margin-left: 70px;
+        margin-right: 70px;
+    }
+        
+    .texto-arreglar h4 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 400 ;
+        font-size: 22px;
+        font-style: normal;
+        color: #0927C5;
+        text-align: left;
+        margin-left: 20px;
+    }
+    
+    .texto-arreglar p {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 300 ;
+        font-size: 16px;
+        font-style: normal;
+        color: #0927C5;
+        margin-top: -15px;
+        margin-bottom: 18px;
+        padding: 0 25px;
+        text-align: left;
+        margin-left: -5px;
+    }
+
+    
+    .banner-taller h3 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 600 ;
+        font-size: 28px;
+        font-style: normal;
+        color: white;
+        text-align: left;
+        margin-left: -18px;
+        margin-bottom: -30px;
+        margin-top: 115px;
+        padding-top: 25px;
+        padding-bottom: 10px;
+    }
+
+    .banner-taller h4 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 400;
+        font-size: 20px;
+        font-style: normal;
+        color: white;
+        text-align: left;
+        margin-left: -18px;
+        margin-bottom: 20px;
+    }
+
+    .banner-garantias img {
+        margin-top: 0px;
+        margin-bottom: 22px;
+        margin-left: -68px;
+        width: 768px;
+        }
+
+    .banner-garantias {
+            margin-left: -11px;
+            }
+
+    .banner-garantias h3 {
+        position: absolute;
+            font-size: 28px;
+            margin-left: 160px;
+            margin-top: 80px;
+            line-height: 0.1px;
+        }
+    
+    .banner-garantias h4 {
+        position: absolute;
+            font-size: 20px;
+            margin-left: 185px;
+            margin-top: 100px;
+        }
+
+}
+
+/* CSS DE CONTENIDO PARA COMPUTADOR - GARANTÍAS Gaby - inicio */
+
+@media screen and (min-width: 1440px) {
+
+    .contenedor{
+        width: 70%;
+    }
+
+
+
+.banner-inicial-gar h1 {
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-size: 50px;
+        font-style: normal;
+        color: white;
+        letter-spacing: 8px;
+        text-align: center;
+        line-height: 25px;
+    }
+    
+.banner-inicial-gar h2 {
+        font-family:"Staatliches", sans-serif;
+        font-weight: 100;
+        font-size: 45px;
+        font-style: normal;
+        color: white;
+        letter-spacing: 8px;
+        text-align: center;
+    } 
+
+.banner-dias-garantia h3 {
+        position: absolute;
+        font-size: 40px;
+        margin-top: 100px;
+        margin-left: 180px;
+        padding: 0 20px;
+    }
+
+.banner-dias-garantia h4 {
+    position: absolute;
+        font-size: 28px;
+        margin-top: 180px;
+        margin-left: 200px;
+    }
+
+.banner-dias-garantia p {
+    position: absolute;
+        font-size: 22px;
+        margin-left: 200px;
+        margin-top: 250px;
+    }
+
+.sec-arreglar {
+    margin-bottom: 50px;
+}
+
+.imagen-arreglar {
+    width: 100%;
+}
+
+.imagen-arreglar img {
+    margin-bottom: -20px;
+}
+
+.texto-arreglar h3 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 600 ;
+        font-size: 40px;
+        text-align: center;
+        margin-left: 0px;
+        margin-right: 2px;
+        margin-bottom: -10px;
+        margin-top: 70px;
+    }
+        
+.texto-arreglar h4 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 400 ;
+        font-size: 28px;
+        text-align: center;
+        margin-left: 0px;
+    }
+    
+.texto-arreglar p {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 300 ;
+        font-size: 32px;
+        font-style: normal;
+        color: #0927C5;
+        margin-top: -15px;
+        margin-left: 90px;
+        margin-bottom: 50px;
+        padding-right: 120px;
+        text-align: center;
+    }
+
+.banner-taller h3 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 600 ;
+        font-size: 40px;
+        margin-left: 20px;
+        margin-bottom: -30px;
+        margin-top: 115px;
+        padding-top: 25px;
+        padding-bottom: 5px;
+    }
+
+.banner-taller h4 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 400;
+        font-size: 28px;
+        margin-left: 20px;
+        margin-bottom: 10px;
+    }
+
+
+.banner-garantias img {
+        margin-top: 0px;
+        margin-bottom: 25px;
+        width: 1440px;
+        margin-left: -210px;
+        }
+
+
+.banner-garantias h3 {
+        position: absolute;
+            font-size: 45px;
+            margin-left: 300px;
+            margin-top: 145px;
+            line-height: 0.1px;
+        }
+    
+.banner-garantias h4 {
+        position: absolute;
+            font-size: 35px;
+            margin-left: 330px;
+            margin-top: 180px;
+        }
+}
+
+
+/* CSS DE CONTENIDO PARA CELULAR - PREG FRECUENTES - Gaby - inicio */
+
+.preg-img h2 {
+    visibility: hidden;
+}
+
+.banner-prod-2 h2 {
+    visibility: hidden;
+}
+
+.banner-inicial-preg {
+    background-color: #DD580B;
+    justify-content: center;
+}
+
+.banner-inicial-preg h1 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+    font-style: normal;
+    color: white;
+    letter-spacing: 5px;
+    text-align: center;
+}
+
+.banner-inicial-preg h2 {
+    font-family: "Staatliches", sans-serif;
+    font-weight: 100;
+    font-size: 25px;
+    font-style: normal;
+    color: white;
+    letter-spacing: 8px;
+    text-align: center;
+}
+
+.banner-resolver img {
+    width: 100%;
+    padding: 0px;
+    margin-top: 2px;
+}
+
+.banner-resolver h3 {
+    font-family: "Staatliches", sans-serif;
+    position: absolute;
+    font-weight: 300;
+    font-size: 18px;
+    margin-top: 35px;
+    margin-left: 20px;
+    letter-spacing: 4px;
+    color: white;  
+    text-align: left;
+    width: 100%;  
+     }
+        
+.banner-resolver h4 {
+    position: absolute;
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300;
+    color: white;
+    font-size: 16px;
+    margin-top: 60px;
+    text-align: left;
+    margin-left: 20px;
+    }
+
+.preguntas-frecuentes {
+    margin-bottom: 25px;
+    margin-top: -10px;
+}
+
+.preguntas-frecuentes hr {
+    border: none;
+    height: 5px;
+    background: #DD580B;
+    width: 23em;
+    opacity: .25;
+    margin-top: -18px;
+}
+
+.preguntas-frecuentes h4 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 500;
+        font-size: 20px;
+        font-style: normal;
+        color: #DD580B;
+        text-align: left;
+        margin-left: 18px;
+    }
+
+.preguntas-frecuentes p {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 400;
+        font-size: 12px;
+        font-style: normal;
+        color: #DD580B;
+        text-align: left;
+        margin-left: 25px;
+        padding-top: 2px;
+        padding-right: 70px;
+    }
+
+.preg-img .imagenes-preg {
+    display: block;
+    justify-content:space-around;
+    padding: 0px 20px;
+    margin-left: 5px;
+}
+
+.imagenes-preg img {
+            padding-bottom: 15px;
+            width: 100%;
+            height: 50%;
+        }
+
+.banner-prod-2 {
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: -28px;
+    margin-left: 0px;
+         }
+        
+.banner-prod-2 a {
+    position: absolute;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-family: "Work Sans", sans-serif;
+    font-style: normal;
+    background-color: #F9EE04;
+    padding: 6px 12px;
+    margin-top: 95px;
+    margin-left: 20px;
+    display: table;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 -1px 2px black;
+    border-radius: 4px;
+}
+
+.preguntas-pop {
+    visibility: hidden;
+    color: rgb(0, 0, 0);
+    background-color: #F9EE04;
+    text-decoration: none;
+    font-family: "Work Sans", sans-serif;
+    font-size: 12px;
+    display: table;
+    border-radius: 4px;
+    padding: 0px 10px;
+    margin-left: 20px;
+    margin-top: -10px; 
+    margin-bottom: -40px;  
+    box-shadow: 0 -1px 2px black;
+}
+
+
+/* CSS DE CONTENIDO PARA TABLETA - PREG FRECUENTES Gaby - inicio */
+
+@media screen and (min-width: 768px) {
+
+    .contenedor {
+        width: 80%;
+    }
+
+.banner-resolver h3 {
+        position: absolute;
+        font-size: 28px;
+        margin-top: 60px;
+        margin-left: 90px;
+        letter-spacing: 4px;
+         }
+            
+ .banner-resolver h4 {
+        position: absolute;
+        color: white;
+        font-size: 20px;
+        margin-top: 100px;
+        margin-left: 90px;
+        }
+
+.preguntas-frecuentes .contenedor{
+    margin-left: 120px;
+    margin-right: 120px;
+    margin-top: 60px;
+}
+
+.preguntas-frecuentes hr {
+    border: none;
+    height: 4px;
+    background: #DD580B;
+    width: 38em;
+    opacity: .25;
+    margin-top: -18px;
+}
+
+.preguntas-frecuentes {
+    margin-bottom: 35px;
+    margin-left: -50px;
+}
+
+
+.preguntas-frecuentes h4 {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 500;
+        font-size: 22px;
+        font-style: normal;
+        color: #DD580B;
+        text-align: left;
+        margin-left: 22px;
+    }
+
+.preguntas-frecuentes p {
+        font-family: "Work Sans", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        font-style: normal;
+        color: #DD580B;
+        text-align: left;
+        margin-left: 22px;
+        padding-right: 170px;
+    }
+
+.preg-img {
+    margin-top: 35px;
+}
+
+.imagenes-preg img {
+display: block;
+    justify-content:space-around;
+    align-items: center;
+    padding: 0px 30px 25px 98px;
+    object-fit: contain;
+    width: 90%;
+    height: 80%;
+}
+
+.banner-prod-2 img {
+        width: 768px;
+        margin-top: 10px;
+        margin-bottom: -4px;
+}
+
+.banner-prod-2 a {
+    position: absolute;
+    padding: 6px 12px;
+    margin-top: 210px;
+    margin-left: 40px;
+    }
+
+.preguntas-pop {
+        visibility: visible;
+        color: rgb(0, 0, 0);
+        background-color: #F9EE04;
+        text-decoration: none;
+        font-family: "Work Sans", sans-serif;
+        font-size: 15px;
+        display: table;
+        text-align: left;
+        width: 155px;
+        border-radius: 4px;
+        padding: 0px 2px;
+        margin-left: 90px;
+        margin-top: -10px; 
+        margin-bottom: 2px;  
+        box-shadow: 0 -1px 2px black;
+    }
+    
+   
+
+}
+
+/* CSS DE CONTENIDO PARA COMPUTADOR - PREG FRECUENTES - Gaby - inicio */
+
+@media screen and (min-width: 1440px) {
+
+    .contenedor{
+        width: 70%;
+    }
+
+.banner-inicial-preg h1 {
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-size: 50px;
+        font-style: normal;
+        color: white;
+        letter-spacing: 8px;
+        text-align: center;
+        line-height: 25px;
+    }
+    
+.banner-inicial-preg h2 {
+        font-family:"Staatliches", sans-serif;
+        font-weight: 100;
+        font-size: 45px;
+        font-style: normal;
+        color: white;
+        letter-spacing: 8px;
+        text-align: center;
+    } 
+
+.banner-prod-2 {
+    width: 100%;
+}
+
+.banner-prod-2 img {
+        width: 1440px;
+        margin-top: 10px;
+        margin-left: 0px;
+        margin-bottom: 25px;
+}
+
+.banner-prod-2 a {
+        position: absolute;
+        padding: 6px 12px;
+        margin-top: 420px;
+        margin-left: 120px;
+        }
+
+.banner-prod-2 a:hover {
+    position: absolute;
+    color: #F9EE04; 
+    background-color: #000000;
+    padding: 6px 12px;
+    margin-top: 420px;
+    margin-left: 140px;
+    border-radius: 4px;
+}
+
+.banner-resolver h3 {
+    position: absolute;
+    font-size: 45px;
+    margin-top: 120px;
+    margin-left: 210px;
+    letter-spacing: 4px;
+     }
+        
+.banner-resolver h4 {
+    position: absolute;
+    color: white;
+    font-size: 35px;
+    margin-top: 180px;
+    margin-left:210px;
+    }
+
+.preguntas-frecuentes{
+    margin-bottom: 65px;
+    margin-top: 40px;
+    margin-left: 0;
+}
+
+.preguntas-frecuentes .contenedor{
+    margin-left: 200px;
+    margin-right: 200px;
+    margin-top: 60px;
+}
+
+.preguntas-frecuentes hr {
+    height: 6px;
+    width: 65em;
+}
+
+.preguntas-frecuentes h4 {
+    font-size: 28px;
+    text-align: left;
+
+}
+
+.preguntas-frecuentes p {
+    font-size: 27px;
+    text-align: left;
+
+}
+
+.preg-img {
+    margin-top: 25px;
+}
+
+.imagenes-preg img {
+    display: block;
+    justify-content:space-around;
+    align-items: center;
+    padding: 0px 16px 25px 150px;
+    object-fit: contain;
+    width: 90%;
+    height: 80%;
+}
+
+.preguntas-pop {
+    visibility: visible;
+    color: rgb(0, 0, 0);
+    background-color: #F9EE04;
+    text-decoration: none;
+    font-family: "Work Sans", sans-serif;
+    font-size: 16px;
+    display: table;
+    text-align: left;
+    width: 190px;
+    border-radius: 4px;
+    padding: 0px 2px;
+    margin-left: 210px;
+    margin-top: -30px; 
+    margin-bottom: 50px;  
+    box-shadow: 0 -1px 2px black;
+}
+
+.preguntas-pop:hover {
+    visibility: visible;
+    color: #F9EE04;
+    background-color: #000000;
+    font-size: 16px;
+    margin-left: 240px;
+    margin-top: -30px; 
+    margin-bottom: 2px;  
+    box-shadow: 0 -1px 2px black;
+}
+}
+
+/* Sofi - inicio */
+
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor{
+    width: 95%;
+    margin: auto;
+}
+
+.quienes-somos img{
+    width: 100%;
+}
+
+.quienes-somos h3{
+    background-color: #6892FE;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: 250px;
+    margin-top: 60px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 16px;
+    letter-spacing: 1px;
+    transform: rotate(-15deg);
+    position: absolute;
+}
+
+.general-somos{
+    background-color: #F9EE06;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+    width: auto;
+    justify-content: center;
+    margin-top: -4px;
+}
+
+.somos .linea1{
+    width: 80%;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    border:  1px solid black;
+}
+
+.mision{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: black;
+    font-size: 14px;
+    padding-bottom: 8px;
+    margin-bottom: 0;
+    letter-spacing: 3px;
+}
+
+.somos h2{
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    margin-top: 15px;
+    margin-bottom: 40px;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.valores{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    color: black;
+    font-size: 20px;
+    margin: 0;
+}
+
+.texto-somos{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: black;
+    font-size: 16px;
+    margin: 20px;
+}
+
+.quienes-somos h1{
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 35px;
+    color: white;
+    text-shadow: 2px 2px 8px black;
+    position: absolute;
+    padding-top: 130px;
+    padding-left: 23px;
+    margin: 10px;
+    text-align: center;
+    line-height: 90%;
+}
+
+.general-valores{
+    background-color: white;
+    padding-top: 50px;
+    padding-bottom: 65px;
+    text-align: center;
+}
+
+.nuestros-valores h2{
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    margin-top: 10px;
+    color: #F9EE06;
+}
+
+.nuestros-valores h3{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 530;
+    font-style: normal;
+    color: black;  
+    font-size: 20px; 
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.nuestros-valores h4{
+    background-color: #F26419;
+    border: 1px solid black;
+    border-radius: 12px;
+    margin-left: 200px;
+    margin-right: 150px;
+    margin-top: -20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    letter-spacing: 1px;
+    transform: rotate(-15deg);
+    position: absolute;
+}
+
+.nuestros-valores hr{
+    width: 47%;
+    border: 1px solid #F9EE06;
+    margin-top: 2px;
+}
+
+.general-changes{
+    background-color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+    margin-top: -40px;
+}
+
+.general-changes .contenedor{
+    width: 100%;
+}
+
+.big-changes{
+    text-align: center;
+    justify-content: center;
+}
+
+.big-changes h4{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 340;
+    font-style: normal;
+    color: white;
+    position: absolute;
+    text-shadow: 2px 2px 8px black;
+    padding-left: 155px;
+    padding-top: 40px;
+}
+
+.big-changes .fondo-bc{
+    width: 100%;
+    padding-left: 0;
+    float: initial;
+
+}
+
+.big-changes .logo-doble{
+    position: absolute;
+    height: auto;
+    width: 150px;
+    margin-left: 135px;
+    
+    margin-top: 132px;
+    filter: drop-shadow( 2px 2px 5px rgb(66, 66, 66));
+}
+
+.big-changes h2{
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    margin-top: 10px;
+    position: absolute;
+    color: white;
+    text-shadow: 2px 2px 8px rgb(66, 66, 66);
+    padding-top: 70px;
+    padding-left: 122px;
+}
+
+.somos-bigchanges{
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+
+}
+
+.texto-big{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: black;
+    font-size: 16px;
+    margin: 20px;
+}
+
+.general-responsability{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+    background-color: #F26419;
+}
+
+.general-responsability h2{
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    margin-top: 10px;
+    color: white;
+}
+
+.general-brand{
+    justify-content: center;
+    align-content: center;
+}
+
+.general-btn-res{
+    display: block;
+    justify-content: center;
+    align-items: center;
+}
+
+.responsability-1{
+    background-color: #3E967E;
+    border: 2px solid black;
+    border-radius: 12px;
+    padding: 0px 12px;
+    width: 110px;
+    margin: auto;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.responsability-1 h4{
+    font-family: "Staatliches", sans-serif;
+    font-weight: 300;
+    font-size: 28px;
+    color: black;
+    padding: 0;
+    margin: 0;
+    padding: 0 0 ;
+}
+
+.responsability-2{
+    background-color: #FCE801;
+    border: 2px solid black;
+    border-radius: 12px;
+    padding: 0px 10px;
+    width: 110px;
+    margin: auto;
+    margin-bottom: 25px;
+}
+
+.responsability-2 h4{
+    color:black;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 300;
+    font-size: 28px;
+    padding: 0;
+    margin: 0;
+    padding: 0 0 ;
+}
+
+.responsability-3{
+    background-color: #6892FE;
+    border: 2px solid black;
+    border-radius: 12px;
+    padding: 0px 10px;
+    width: 110px;
+    margin: auto;
+}
+
+.responsability-3 h4{
+    color:black;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 300;
+    font-size: 28px;
+    padding: 0;
+    margin: 0;
+    padding: 0 0 ;
+}
+
+.imagenes-somos .contenedor{
+    width: 100%;
+}
+
+.slider-plastico{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 8px;
+    margin-bottom: -1px;
+}
+
+.slider-plastico .contenedor{
+    width: 100%;
+    margin: 0;
+}
+
+.slider-algodon{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 8px;
+    margin-bottom: -1px;
+}
+
+.slider-comunidades{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 8px;
+    margin-bottom: -25px;
+}
+
+.item-slider img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.imagenes-somos h2{
+display: none;
+}
+
+
+/*ESTILOS TABLETA */
+@media screen and (min-width: 768px){
+    .contenedor {
+        width: 80%;
+    }
+
+    .quienes-somos h1{
+        font-family: "Staatliches", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 55px;
+        color: white;
+        text-shadow: 2px 2px 8px black;
+        position: absolute;
+        padding-top: 300px;
+        padding-left: 50px;
+        margin: 10px;
+        text-align: center;
+        line-height: 90%;
+    }
+    
+    .quienes-somos h3{
+        background-color: #6892FE;
+        border: 1px solid black;
+        border-radius: 12px;
+        margin-left: 490px;
+        margin-top: 115px;
+        padding-top: 2px;
+        padding-bottom: 2px;
+        padding-left: 13px;
+        padding-right: 13px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 23px;
+        letter-spacing: 2px;
+        transform: rotate(-15deg);
+        position: absolute;
+    }
+
+    .mision{
+        font-family: "Work Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+        color: black;
+        font-size: 18px;
+        padding-bottom: 8px;
+        margin-bottom: 0;
+        letter-spacing: 3px;  
+    }
+
+    .somos h2{
+        font-family: "Staatliches", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 40px;
+        margin-top: 15px;
+        margin-bottom: 40px;
+        margin-left: 70px;
+        margin-right: 70px;
+    }
+
+    .contenedor-valores{
+        display: flex;
+        margin-right: 10px;
+        margin-left: 13px;
+        justify-content: center;
+    }
+
+    .valores{
+        font-family: "Work Sans", sans-serif;
+        font-weight: 600;
+        font-style: italic;
+        color: black;
+        font-size: 20px;
+        margin: 0;
+    }
+    
+    .texto-somos{
+        font-family: "Work Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+        color: black;
+        font-size: 20px;
+        margin: 0;
+        margin-left: 30px;
+        margin-right: 30px;
+        padding-bottom: 30px;
+    }
+
+    .somos .linea1{
+        width: 100%;
+        margin-top: 50px;
+        margin-bottom: 50px;
+        border:  1px solid black;
+    }
+
+    .nuestros-valores h2{
+        font-family: "Staatliches", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 40px;
+        margin-top: 10px;
+        color: #F9EE06;
+    }
+    .nuestros-valores h3{
+        font-family: "Work Sans", sans-serif;
+        font-weight: 530;
+        font-style: normal;
+        color: black;  
+        font-size: 25px; 
+        margin-top: 15px;
+        margin-bottom: 15px;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+    
+    .nuestros-valores h4{
+        background-color: #F26419;
+        border: 1px solid black;
+        border-radius: 18px;
+        margin-left: 325px;
+        margin-right: 150px;
+        margin-top: -28px;
+        padding-left: 25px;
+        padding-right: 25px;
+        padding-top: 6px;
+        padding-bottom: 6px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 23px;
+        letter-spacing: 1px;
+        transform: rotate(-15deg);
+        position: absolute;
+    }
+    
+    .nuestros-valores hr{
+        width:35%;
+        border: 1px solid #F9EE06;
+        margin-top: 2px;
+    }
+    
+    .big-changes h4{
+        font-family: "Work Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+        color: white;
+        position: absolute;
+        text-shadow: 2px 2px 8px black;
+        padding-left: 295px;
+        padding-top: 130px;
+        font-size: 20px;
+        letter-spacing: 3px;
+    }
+    
+    .big-changes .logo-doble{
+        position: absolute;
+        height: auto;
+        width: 200px;
+        margin-left: 278px;
+        margin-top: 250px;
+        filter: drop-shadow( 2px 2px 5px rgb(66, 66, 66));
+    }
+
+    .big-changes h2{
+        font-family: "Staatliches", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 45px;
+        margin-top: 10px;
+        position: absolute;
+        color: white;
+        text-shadow: 2px 2px 8px rgb(66, 66, 66);
+        padding-top: 170px;
+        padding-left: 280px;
+    }
+    
+    .somos-bigchanges{
+        margin-top: 50px;
+        margin-left: 30px;
+        margin-right: 30px;
+    
+    }
+    
+    .texto-big{
+        font-family: "Work Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+        color: black;
+        font-size: 20px;
+        margin-left: 60px;
+        margin-right: 60px;
+    }
+    
+    .general-responsability h2{
+        font-size: 45px;
+        margin-top: 10px;
+        margin-bottom: 0;
+    }
+    
+    
+    .general-btn-res{
+        display: flex;
+    }
+
+    .responsability-1{
+        padding: 0px 15px;
+        width: 150px;
+        margin: auto;
+        margin-top: 25px;
+        margin-bottom: 25px;
+    }
+    .responsability-1 h4{
+        font-family: "Staatliches", sans-serif;
+        font-weight: 300;
+        font-size: 32px;
+        color: black;
+    }
+    
+    .responsability-2{
+        padding: 0px 15px;
+        width: 150px;
+        margin: auto;
+        margin-bottom: 25px;
+    }
+    
+    .responsability-2 h4{
+        color:black;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 300;
+        font-size: 32px;
+    }
+    
+    .responsability-3{
+        padding: 0px 15px;
+        width: 150px;
+        margin: auto;
+    }
+    .responsability-3 h4{
+        color:black;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 300;
+        font-size: 32px;
+    }
+
+    
+}
+
+
+/*ESTILOS COMPUTADOR */
+@media screen and (min-width:1200px){
+    .contenedor{
+        width: 70%;
+    }
+
+    .quienes-somos h1{
+        font-size: 110px;
+        padding-top: 500px;
+        padding-left: 120px;
+        margin: 10px;
+        line-height: 90%;
+    }
+
+    .quienes-somos h3{
+        background-color: #6892FE;
+        border: 1px solid black;
+        border-radius: 25px;
+        margin-left: 900px;
+        margin-top: 200px;
+        padding-top: 6px;
+        padding-bottom: 6px;
+        padding-left: 30px;
+        padding-right: 30px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 40px;
+        letter-spacing: 3px;
+        transform: rotate(-15deg);
+        position: absolute;
+    }
+    
+    .mision{
+        font-size: 28px;
+        padding-bottom: 8px;
+        letter-spacing: 4px;
+    }
+
+    .somos h2{
+        font-size: 70px;
+        margin-top: 15px;
+        margin-bottom: 40px;
+        margin-left: 90px;
+        margin-right: 90px;
+    }
+
+    .contenedor-valores{
+        display: flex;
+        margin-right: 10px;
+        margin-left: 13px;
+        justify-content: center;
+    }
+
+    .valores{
+        font-size: 32px;
+        margin: 0;
+    }
+    
+    .texto-somos{
+        font-family: "Work Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+        color: black;
+        font-size: 32px;    
+        margin: 0;
+        margin-left: 30px;
+        margin-right: 30px;
+        padding-bottom: 30px;
+    }
+
+    .somos .linea1{
+        width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 90px;
+        margin-bottom: 90px;
+        border:  1px solid black; 
+    }
+
+    .nuestros-valores h2{
+        font-family: "Staatliches", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 68px;
+        margin-top: 10px;
+        color: #F9EE06;
+    }
+
+    .nuestros-valores h3{
+        font-family: "Work Sans", sans-serif;
+        font-weight: 530;
+        font-style: normal;
+        color: black;  
+        font-size: 45px; 
+        margin-top: 15px;
+        margin-bottom: 15px;
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+    
+    .nuestros-valores h4{
+        background-color: #F26419;
+        border: 2px solid black;
+        border-radius: 12px;
+        margin-left: 550px;
+        margin-right: 150px;
+        margin-top: -40px;
+        padding-left: 20px;
+        padding-right: 20px;
+        padding-top: 2px;
+        padding-bottom: 2px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 40px;
+        letter-spacing: 1px;
+        transform: rotate(-15deg);
+        position: absolute;
+    }
+    
+    .nuestros-valores hr{
+        border: 2px solid #F9EE06;
+    }
+    
+    .big-changes h4{
+        color: white;
+        position: absolute;
+        text-shadow: 2px 2px 8px black;
+        padding-left: 595px;
+        padding-top: 275px;
+        font-size: 32px;
+        letter-spacing: 3px;
+    }
+    
+    .big-changes .logo-doble{
+        position: absolute;
+        height: auto;
+        width: 315px;
+        margin-left: 560px;
+        margin-top: 455px;
+        filter: drop-shadow( 2px 2px 5px rgb(66, 66, 66));
+    }
+
+    .big-changes h2{
+        font-size: 70px;
+        margin-top: 10px;
+        position: absolute;
+        color: white;
+        text-shadow: 2px 2px 8px rgb(66, 66, 66);
+        padding-top: 345px;
+        padding-left: 530px;
+        letter-spacing: 8px;
+    }
+    
+    .somos-bigchanges{
+        margin-top: 80px;
+        margin-bottom: 60px;
+        margin-left: 100px;
+        margin-right: 100px;
+    
+    }
+    
+    .texto-big{
+        font-family: "Work Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+        color: black;
+        font-size: 32px;
+        margin-left: 150px;
+        margin-right: 150px;
+    }
+    
+    
+    
+    .general-responsability h2{
+        font-size: 68px;
+        margin-top: 10px;
+        margin-bottom: 40px;
+    }
+    
+    
+    .general-btn-res{
+        display: flex;
+    }
+
+    .responsability-1{
+        padding: 0px 15px;
+        width: 200px;
+        margin: auto;
+        margin-top: 25px;
+        margin-bottom: 25px;
+    }
+    .responsability-1 h4{
+        font-family: "Staatliches", sans-serif;
+        font-weight: 300;
+        font-size: 50px;
+        color: black;
+    }
+    
+    .responsability-2{
+        padding: 0px 15px;
+        width: 200px;
+        margin: auto;
+        margin-bottom: 25px;
+    }
+    
+    .responsability-2 h4{
+        color:black;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 300;
+        font-size: 50px;
+    }
+    
+    .responsability-3{
+        padding: 0px 15px;
+        width: 200px;
+        margin: auto;
+    }
+    .responsability-3 h4{
+        color:black;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 300;
+        font-size: 50px;
+    }
+
+   
+    .general-btn-res{
+        display: flex;
+    }
+
+    .imagenes-somos h2{
+        display: none;
+        }
+
+
+}
+
+
+/*ESTILOS SAJU CREW */
+.imagen-banner-sc{
+    width: 100%;    
+    margin: 0;
+}
+
+.banner-sajucrew .contenedor{
+    width: 100%;
+}
+    
+ .general-banner-sc .logo-mc{
+    position: absolute;
+    width: 50px;
+    height: auto;
+    padding-left: 0x;
+    padding-top: 75px;
+    margin-left: 145px;
+ }
+
+ .general-banner-sc h1{
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 35px;
+    color: white;
+    position: absolute;
+    padding-top: 63px;
+    padding-left: 196px;
+    margin: 10px;
+    text-align: left;
+    line-height: 90%;
+ }
+
+.grid-sajucrew{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 25px;
+    margin-bottom: 70px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.general-sajucrew{
+    background-color: white;
+}
+
+.somos-sajucrew{
+    text-align: center;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    margin-left: 21px;
+    margin-right: 21px;
+  
+}
+
+.texto-crew{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: black;
+    font-size: 16px;
+    margin: 20px;
+    padding: 0;
+
+}
+
+.general-dothings{
+    background-color: black;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+    margin: 0;
+    width: auto;
+}
+
+.dothings{
+    justify-content: center;
+    align-content: center;
+}
+
+.dothings h2{
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    margin-top: 10px;
+    color: white;
+    padding-top: 8px;
+    letter-spacing: 2px;
+}
+
+.dothings img{
+    width: 158px;
+    height: auto;
+    padding-top: 16px;
+}
+
+.general-sajucrew h2{
+    display: none;
+}
+
+/*Formulario */
+.formulario{
+    background-color: #6892FE;
+    padding-left: 3%;
+    padding-right:3% ;
+    padding-top: 30px;
+    padding-bottom: 80px;
+    margin-bottom: -25px;
+}
+.formulario h2{
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-size: 35px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-top: 10px; 
+}
+.formulario h2{
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-top: 55px; 
+}
+.formulario p{
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 16px;    
+    font-style: normal;
+    font-weight: 400;
+    color: white;
+    margin-top: -10px;
+    margin-bottom: 0;
+    margin-left: 2px;
+}
+.contenedorformulario h2{
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-top: 20px; 
+}
+.form-grupo{
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 16px;    
+    font-style: normal;
+    font-weight: 400;
+    color: white;
+    margin-top:15px;
+    margin-bottom: 0;
+    margin-left: 2px;
+}
+.form-grupo input{
+    border-radius: 8px;
+}
+.fecha-nacimiento{
+    margin-top: 2%;
+}
+.btn-enviar{
+    background-color: #F9EE04;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: 0;
+    margin-top: 0;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+
+
+
+/*ESTILOS TABLETA */
+@media screen and (min-width: 768px){
+    .contenedor {
+        width: 80%;
+    }
+
+    .grid-sajucrew{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+     .general-banner-sc .logo-mc{
+        position: absolute;
+        width: 80px;
+        height: auto;
+        margin-left: 270px;
+        padding-top: 143px;
+     }
+    
+     .general-banner-sc h1{
+        font-size: 55px;
+        padding-top: 130px;
+        padding-left: 350px;
+        margin: 10px;
+        text-align: left;
+        line-height: 90%;
+     }
+  
+    .general-sajucrew{
+        background-color: white;
+    }
+    
+    .somos-sajucrew{
+        text-align: center;
+        margin-bottom: 70px;
+        margin-top: 50px;
+        margin-left: 21px;
+        margin-right: 21px;
+      
+    }
+    
+    .texto-crew{
+        font-family: "Work Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+        color: black;
+        font-size: 20px;
+        margin: 20px;
+        margin-left: 30px;
+        margin-right: 30px;
+        padding: 0;
+    
+    }
+    
+    .dothings h2{
+        font-family: "Staatliches", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 22px;
+        margin-top: 10px;
+        color: white;
+        padding-top: 15px;
+        letter-spacing: 2px;
+    }
+    
+    .dothings img{
+        width: 158px;
+        height: auto;
+        padding-top: 22px;
+    }
+
+    .general-sajucrew h2{
+        display: none;
+    }
+
+    .formulario{
+        background-color: #6892FE;
+        padding-left: 15%;
+        padding-right: 15%;
+        padding-top: 30px;
+        padding-bottom: 80px;
+    }
+    .formulario h2{
+        color: white;
+        font-family: "Staatliches", sans-serif;
+        font-size: 45px;
+        font-weight: 400;
+        margin-bottom: 10px;
+        margin-top: 55px; 
+    }
+    .formulario p{
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 20px;    
+        font-style: normal;
+        font-weight: 400;
+        color: white;
+        margin-top: -10px;
+        margin-bottom: 0;
+        margin-left: 2px;
+    }
+    .contenedorformulario h2{
+        color: white;
+        font-family: "Staatliches", sans-serif;
+        font-size: 40px;
+        font-weight: 400;
+        margin-bottom: 10px;
+        margin-top: 20px; 
+    }
+    .form-grupo{
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 18px;    
+        font-style: normal;
+        font-weight: 400;
+        color: white;
+        margin-top:15px;
+        margin-bottom: 0;
+        margin-left: 2px;
+    }
+    .form-grupo input{
+        border-radius: 8px;
+    }
+    .fecha-nacimiento{
+        margin-top: 2%;
+    }
+    .btn-enviar{
+        background-color: #F9EE04;
+        border: 1px solid black;
+        border-radius: 10px;
+        margin-left: 0;
+        margin-top: 0;
+        padding-top: 2px;
+        padding-bottom: 2px;
+        padding-left: 10px;
+        padding-right: 10px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 35px;
+        letter-spacing: 1px;
+    }
+}
+
+/*ESTILOS COMPUTADOR */
+@media screen and (min-width:1200px){
+    .contenedor{
+        width: 70%;
+    }
+
+    .grid-sajucrew{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-left: 30px;
+    }
+
+    .general-banner-sc .logo-mc{
+        position: absolute;
+        width: 160px;
+        height: auto;
+        margin-left: 510px;
+        padding-top: 270px;
+     }
+    
+     .general-banner-sc h1{
+        font-size: 110px;
+        padding-top: 250px;
+        padding-left: 680px;
+        margin: 10px;
+        text-align: left;
+        line-height: 90%;
+     }
+  
+    .general-sajucrew{
+        background-color: white;
+        margin-bottom: 100px;
+    }
+
+    .somos-sajucrew{
+        text-align: center;
+        margin-bottom: 90px;
+        margin-top: 80px;
+        margin-left: 21px;
+        margin-right: 21px;
+    }
+
+    .texto-crew{
+        font-family: "Work Sans", sans-serif;
+        font-weight: 300;
+        font-style: normal;
+        color: black;
+        font-size: 32px;
+        margin: 20px;
+        margin-left: 30px;
+        margin-right: 30px;
+        padding: 0;
+    
+    }
+    
+    .dothings h2{
+        font-family: "Staatliches", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 32px;
+        margin-top: 10px;
+        color: white;
+        padding-top: 15px;
+        letter-spacing: 3px;
+    }
+    
+    .dothings img{
+        width: 200px;
+        height: auto;
+        padding-top: 32px;
+    }
+
+    .general-sajucrew h2{
+        display: none;
+    }
+
+    .btn-enviar:hover {
+        background-color: #6892FE;
+    }
+
+    .formulario{
+        background-color: #6892FE;
+        padding-left: 18%;
+        padding-right: 18%;
+        padding-top: 30px;
+        padding-bottom: 80px;
+    }
+    .formulario h2{
+        color: white;
+        font-family: "Staatliches", sans-serif;
+        font-size: 65px;
+        font-weight: 400;
+        margin-bottom: 10px;
+        margin-top: 55px; 
+    }
+    .formulario p{
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 28px;    
+        font-style: normal;
+        font-weight: 400;
+        color: white;
+        margin-top: -10px;
+        margin-bottom: 0;
+        margin-left: 2px;
+    }
+    .contenedorformulario h2{
+        color: white;
+        font-family: "Staatliches", sans-serif;
+        font-size: 60px;
+        font-weight: 400;
+        margin-bottom: 10px;
+        margin-top: 20px; 
+    }
+    .form-grupo{
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 25px;    
+        font-style: normal;
+        font-weight: 400;
+        color: white;
+        margin-top:15px;
+        margin-bottom: 0;
+        margin-left: 2px;
+    }
+    .form-grupo input{
+        border-radius: 8px;
+    }
+    .fecha-nacimiento{
+        margin-top: 2%;
+    }
+    .btn-enviar{
+        background-color: #F9EE04;
+        border: 1px solid black;
+        border-radius: 10px;
+        margin-left: 0;
+        margin-top: 0;
+        padding-top: 2px;
+        padding-bottom: 2px;
+        padding-left: 10px;
+        padding-right: 10px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 45px;
+        letter-spacing: 1px;
+    }
+}
+
+
+
+
+/*ESTILOS GAFAS */
+
+.general-gafas{
+    background-color: #3E967E;
+    padding: 20px;
+    margin: 0;
+    justify-content: left;
+}
+
+
+.cabezotes-gafas h1{
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: left;
+    margin-bottom: 0;
+}
+
+.cabezotes-gafas h3{
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: left;
+    margin-top: 0;
+
+}
+
+.general-banner-gafas img{
+    width: 100%;
+    margin: 0;
+    
+}
+
+.h3-1{
+    background-color: #F26419;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: 10px;
+    margin-top: -23px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    letter-spacing: 1px;
+    position: absolute;
+}
+
+.h3-2{
+    display: none;
+}
+
+
+
+
+.banner-gafas .contenedor{
+    width: 100%;
+}
+
+section.general-banner-gafas .contenedor{
+    width: 100%;
+}
+
+.superior-gafas{
+display: block;
+justify-content: space-between;
+align-items: center;
+margin-left: 75px;
+margin-bottom: 55px;
+
+}
+
+.titulo-gafas h2{
+    color: #F26419;
+    font-family: "Staatliches", sans-serif;
+    font-size: 35px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-top: 55px;
+}
+
+.btn-opciones a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 14px;
+    background-color: white;
+    padding: 4px 4px ;
+    padding-left: 20px;
+    padding-right: 25px;
+    border-radius: 25px;
+    font-weight: 300;
+
+}
+
+.btn-opciones a:hover{
+    background-color: #CECECE;
+}
+
+.tarjeta-gafas{
+    background-color: #CECECE;
+    width: 80%;
+    height: auto;
+    border-radius: 20px;
+    padding: 10px;
+    padding-bottom: 20px;
+    margin-left: -3px;
+    margin-bottom: 25px;
+    
+}
+
+.tarjeta-gafas h3{
+    font-family: "Work Sans", sans-serif;
+    font-size: 26px;    
+    font-style: normal;
+    font-weight: 700;
+    color: black;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    margin-left: 2px;
+}
+
+.tarjeta-gafas h4{
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 18px;    
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    margin-top: -10px;
+    margin-bottom: 30px;
+    margin-left: 2px;
+}
+
+.tarjeta-gafas img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.caja-gafas{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 8px;
+    align-content: center;
+    justify-content: center;
+    margin-left: 75px;
+    margin-top: 30px;
+
+}
+
+.tarjeta-gafas a{
+    width: 100%;
+    text-decoration: none;
+    border: 2px solid black;
+    background-color: #3E967E;
+    padding: 8px 56px;
+    border-radius: 15px;
+    text-align: center;
+    justify-content: center;
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 16px;    
+    font-style: normal;
+    font-weight: 700;
+    color: black;
+    margin: auto;
+}
+
+
+/*ESTILOS TABLETA */
+@media screen and (min-width: 768px){
+    .contenedor {
+        width: 80%;
+    }
+
+    .caja-gafas{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0;
+        margin-left:50px;
+        margin-bottom: 35px;
+
+    }
+
+    .tarjeta-gafas{
+        width: 85%;
+    }
+
+    .general-gafas{
+        background-color: #3E967E;
+        padding: 20px;
+        margin: 0;
+        justify-content: left;
+    }
+    
+    
+    .cabezotes-gafas h1{
+        font-size: 35px;
+        font-style: normal;
+    }
+    
+    .cabezotes-gafas h3{
+        font-size: 15px;
+    }
+    
+    .h3-1{
+        background-color: #F26419;
+        border: 1px solid black;
+        border-radius: 10px;
+        margin-left: 115px;
+        margin-top: -23px;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        padding-left: 40px;
+        padding-right: 40px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 20px;
+        letter-spacing: 1px;
+        position: absolute;
+    }
+    
+    .h3-2{
+        display: block;
+        background-color: #F26419;
+        border: 1px solid black;
+        border-radius: 10px;
+        margin-left: 470px;
+        margin-top: -23px;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        padding-left: 20px;
+        padding-right: 20px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 20px;
+        letter-spacing: 1px;
+        position: absolute;
+    }
+    
+    .superior-gafas{
+    display: block;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 55px;
+    margin-bottom: 55px;
+    }
+    
+    .titulo-gafas h2{
+        color: #F26419;
+        font-family: "Staatliches", sans-serif;
+        font-size: 45px;
+        font-weight: 400;
+        margin-bottom: 10px;
+        margin-top: 55px;
+    }
+    
+    .btn-opciones a {
+        text-decoration: none;
+        color: black;
+        border: 1px solid black;
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 20px;
+        background-color: white;
+        padding: 4px 4px ;
+        padding-left: 20px;
+        padding-right: 25px;
+        border-radius: 25px;
+        font-weight: 300;
+    
+    }
+    
+    .tarjeta-gafas{
+        background-color: #CECECE;
+        width: 80%;
+        height: auto;
+        border-radius: 20px;
+        padding: 10px;
+        padding-bottom: 20px;
+        margin-left: 3px;
+        margin-bottom: 25px;
+        
+    }
+    
+    .tarjeta-gafas h3{
+        font-family: "Work Sans", sans-serif;
+        font-size: 26px;    
+        font-style: normal;
+        font-weight: 700;
+        color: black;
+        margin-top: 20px;
+        margin-bottom: 12px;
+        margin-left: 2px;
+    }
+    
+    .tarjeta-gafas h4{
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 20px;    
+        font-style: normal;
+        font-weight: 400;
+        color: black;
+        margin-top: -10px;
+        margin-bottom: 30px;
+        margin-left: 2px;
+    }
+    
+    .tarjeta-gafas img{
+        width: 100%;
+        border-radius: 20px;
+    }
+    
+    .tarjeta-gafas a{
+        width: 100%;
+        text-decoration: none;
+        border: 2px solid black;
+        background-color: #3E967E;
+        padding: 8px 35px;
+        border-radius: 15px;
+        text-align: center;
+        justify-content: center;
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 16px;    
+        font-style: normal;
+        font-weight: 700;
+        color: black;
+        margin: auto;
+    }
+    
+}
+
+
+/*ESTILOS COMPUTADOR */
+@media screen and (min-width:1200px){
+    .contenedor{
+        width: 70%;
+    }
+
+    .caja-gafas{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin-left: 50px;
+    }
+
+    .superior-gafas{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-left: 55px;
+        margin-right: 32px;
+        margin-bottom: 55px;
+        align-content: center;
+    }
+
+    .tarjeta-gafas{
+        width: 90%;
+    }
+
+   
+
+    .general-gafas{
+        background-color: #3E967E;
+        padding: 20px;
+        margin: 0;
+        justify-content: left;
+    }
+    
+    
+    .cabezotes-gafas h1{
+        font-size: 80px;
+        font-style: normal;
+    }
+    
+    .cabezotes-gafas h3{
+        font-size: 40px;
+    }
+    
+    .h3-1{
+        background-color: #F26419;
+        border: 1px solid black;
+        border-radius: 20px;
+        margin-left: 235px;
+        margin-top: -40px;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        padding-left: 40px;
+        padding-right: 40px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 45px;
+        letter-spacing: 1px;
+        position: absolute;
+    }
+    
+    .h3-2{
+        display: block;
+        background-color: #F26419;
+        border: 1px solid black;
+        border-radius: 20px;
+        margin-left: 815px;
+        margin-top: -40px;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        padding-left: 20px;
+        padding-right: 20px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 45px;
+        letter-spacing: 1px;
+        position: absolute;
+    }
+    
+    
+    .titulo-gafas h2{
+        color: #F26419;
+        font-family: "Staatliches", sans-serif;
+        font-size: 75px;
+        font-weight: 400;
+        margin-bottom: 10px;
+        margin-top: 90px;
+    }
+    
+    .btn-opciones a {
+        font-size: 28px;
+        background-color: white;
+        padding-left: 20px;
+        padding-right: 25px;
+        border-radius: 25px;
+        margin-right: 0px;
+    }
+
+    .btn-opciones {
+        margin-top: 75px;
+    }
+    
+    .tarjeta-gafas{
+        background-color: #CECECE;
+        width: 80%;
+        height: auto;
+        border-radius: 20px;
+        padding: 10px;
+        padding-bottom: 20px;
+        margin-left: 3px;
+        margin-bottom: 25px;
+        
+    }
+
+    .superior-gafas h2 a{
+        align-items: center;
+    }
+    
+    .tarjeta-gafas h3{
+        font-family: "Work Sans", sans-serif;
+        font-size: 30px;    
+        font-style: normal;
+        font-weight: 700;
+        color: black;
+        margin-top: 20px;
+        margin-bottom: 12px;
+        margin-left: 2px;
+    }
+    
+    .tarjeta-gafas h4{
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 24px;    
+        font-style: normal;
+        font-weight: 400;
+        color: black;
+        margin-top: -10px;
+        margin-bottom: 30px;
+        margin-left: 2px;
+    }
+    
+    .tarjeta-gafas img{
+        width: 100%;
+        border-radius: 20px;
+    }
+    
+    .tarjeta-gafas a{
+        width: 100%;
+        text-decoration: none;
+        border: 2px solid black;
+        background-color: #3E967E;
+        padding: 8px 26px;
+        border-radius: 15px;
+        text-align: center;
+        justify-content: center;
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 22px;    
+        font-style: normal;
+        font-weight: 700;
+        color: black;
+        margin: auto;
+    }
+
+    .tarjeta-gafas a:hover{
+        background-color: #CECECE;
+        color: white;
+    }
+
+}
+
+
+
+/*Mafe - Inicio */
+/*ESTILOS CELULAR */
+body{
+    margin: 0;
+}
+/*PROCESOS */
+.mr-nuestrosprocesos{
+    background-color: #6892FE;
+    text-align: center;
+    padding-top: 5%;
+}
+.mr-nuestrosprocesos h3{
+    margin-top: 0;
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: center;
+    margin-bottom: 0;
+}
+.mr-nuestrosprocesos h1{
+    margin-top: 3%;
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: center;
+    margin-bottom: 3%;
+}
+.mr-plastico{
+    background-image: url("../images/tapasazules.png");
+    background-repeat: repeat;
+    background-size: contain;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+.mr-plastico h2{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 530;
+    font-style: normal;
+    font-size: 30px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    margin-left: 60px;
+    margin-right: 60px;
+    color: white;
+}
+.mr-pasos{
+    text-align: center;
+}
+.mr-proceso {
+    background-color: #6892fece;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 5% 10% 5% 10% ;
+    margin-top: 0;
+}
+.mr-proceso h3{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 530;
+    font-style: normal;
+    color: white;  
+    font-size: 20px;
+    text-align: left;
+    letter-spacing: -1px; 
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.mr-tarjetaproceso{
+    object-position: center;
+    margin: 5%;
+    text-align: center;
+}
+.mr-tarjetaproceso h4{
+    font-family: "Staatliches", sans-serif;
+    font-weight: 00;
+    font-style: normal;
+    font-size: 20px;
+    color: white;
+}
+.mr-tarjetaproceso img {
+    border-radius: 50%;
+    object-fit: cover;
+    height: 200px;
+    width: 200px;
+    
+}
+.mr-prendas {
+    height: 20%;
+    height: 20%;
+    background: linear-gradient( 
+        to bottom,
+        rgba(0,0,0,0),
+        rgba(0,0,0,0.7)), url("../images/ropa.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    padding: 5%;
+}
+.mr-prendas h2{
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: center;
+    margin-bottom: 0;
+}
+.mr-prendas h3{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: white;  
+    font-size: 20px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    letter-spacing: -1px;
+}
+.mr-coleccion{
+    background-color: #3E967E;
+    padding: 5%;
+}
+.mr-coleccion h2{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 530;
+    font-style: normal;
+    color: white;  
+    font-size: 23px;
+    text-align: left;
+}
+.mr-coleccion h3{
+    font-family: "Staatliches", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    color: white;
+    letter-spacing: -0.2px; 
+    margin-top: 3%;
+}
+.mr-coleccion h4{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: white;  
+    font-size: 15px;
+    text-align: center;
+}
+.sellos{
+    gap: 5%;
+}
+.tarjetasellos img {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+
+}
+.mr-gafas{
+    background: linear-gradient( 
+        to bottom,
+        rgba(0,0,0,0),
+        rgba(0,0,0,0.7)), url("../images/cuelgagafas.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 5%;
+    height: 20%;
+}
+.mr-gafas h2{
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: center;
+    margin:0;
+}
+.mr-cuelgagafas{
+    background-color: orangered;
+    text-align: center;
+    padding: 5%;
+}
+.mr-cuelgagafas h3{
+    font-family: "Staatliches", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    color: white;
+    letter-spacing: -0.2px; 
+    margin-top: 3%;
+}
+.mr-cuelgagafas h4{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 350;
+    font-style: normal;
+    color: white;  
+    font-size: 15px;
+    text-align: center;
+}
+.mr-tarjetagafas img{
+    border-radius: 50% 50%;
+    object-fit: cover;
+    height: 200px;
+    width: 200px;
+    padding: 3%;
+}
+.mr-cool{
+    background: linear-gradient( 
+        to bottom,
+        rgba(0,0,0,0.3),
+        rgba(0,0,0,0.9)), url("../images/cool.png");
+    height: 40%;
+    padding: 5%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.mr-cool h3{
+    font-family: "Staatliches", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 23px;
+    color: white;  
+    text-align: center;
+}
+.mr-cool h4{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 530;
+    font-style: normal;
+    color: white;  
+    font-size: 15px;
+    text-align: center;
+}
+
+/*ESTILOS TABLETA */
+@media screen and (min-width: 768px){
+    .mr-nuestrosprocesos h3{
+        font-size: 23px;
+       
+    }
+    .mr-nuestrosprocesos h1{
+        font-size: 55px;        
+    }
+    .mr-plastico h2{
+        font-size: 40px;
+    }
+    .mr-proceso h3{  
+        font-size: 23px;
+    }
+    .mr-pasos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-column-gap: 3px;
+        grid-row-gap: 3px;
+    }
+    .mr-prendas h2{
+        font-size: 40px;
+    }
+    .mr-prendas h3{ 
+        font-size: 23px;
+    }
+    .mr-coleccion h2{
+        font-size: 40px;
+    }
+    .mr-coleccion h3{
+        font-size: 23px;
+    }
+    .mr-coleccion h4{
+        font-size: 20px;
+    }
+    .sellos{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-column-gap: 3px;
+        grid-row-gap: 3px;
+    }
+    .mr-gafas h2{
+        font-size: 40px;
+    }
+    .mr-cuelgagafas{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(1, 1fr);
+        grid-column-gap: 3px;
+        grid-row-gap: 3px; 
+    }
+    .mr-cuelgagafas h3{
+        font-size: 23px;
+    }
+    .mr-cuelgagafas h4{  
+        font-size: 20px;
+    }
+    .mr-cool h3{
+        font-size: 23px;
+    }
+    .mr-cool h4{  
+        font-size: 20px;
+    }
+}
+
+/*ESTILOS COMPUTADOR */
+@media screen and (min-width:1200px){
+
+    .mr-nuestrosprocesos h3{
+        font-size: 30px;
+       
+    }
+    .mr-nuestrosprocesos h1{
+        font-size: 70px;        
+    }
+    .mr-plastico h2{
+        font-size: 38px;
+        text-align: left;
+        padding: 2%;
+    }
+    .mr-proceso h3{  
+        font-size: 30px;
+    }
+    .mr-tarjetaproceso img {
+        height: 300px;
+        width: 300px;
+        background-repeat: no-repeat;
+    }
+    .mr-pasos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-column-gap: 3px;
+        grid-row-gap: 3px;
+    }
+    .mr-prendas h2{
+        font-size: 70px;
+    }
+    .mr-prendas h3{ 
+        font-size: 32px;
+    }
+    .mr-coleccion h2{
+        font-size: 38px;
+        text-align: left;
+    }
+    .mr-coleccion h3{
+        font-size: 40px;
+    }
+    .mr-coleccion h4{
+        font-size: 30px;
+    }
+    .sellos{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-column-gap: 3px;
+        grid-row-gap: 3px;
+    }
+    .sellos img{
+        height: 300px;
+        width: 300px;
+    }
+    .mr-gafas h2{
+        font-size: 70px;
+    }
+    .mr-cuelgagafas{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(1, 1fr);
+        grid-column-gap: 3px;
+        grid-row-gap: 3px; 
+    }
+    .mr-cuelgagafas img{
+        height: 300px;
+        width: 300px;
+    }
+    .mr-cuelgagafas h3{
+        font-size: 40px;
+    }
+    .mr-cuelgagafas h4{  
+        font-size: 30px;
+    }
+    .mr-cool h3{
+        font-size: 40px;
+    }
+    .mr-cool h4{  
+        font-size: 30px;
+    }
+}
+
+
+/*MULTICICLAR */
+.mr-multiciclar{
+    background-color: #DD580B;
+    text-align: center;
+    margin-top: 0;
+    padding-top: 5%;
+}
+.mr-quesignifica{
+    text-align: left;
+    padding-left: 5%;
+    padding-right: 3%;
+}
+.mr-multiciclar h1 {
+    margin-top: 3%;
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: center;
+    margin-bottom: 3%;
+}
+.mr-quetexto h2{
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: left;
+}
+.mr-quetexto h3{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: white;  
+    font-size: 23px;
+    text-align: left;
+}
+.mr-quetexto h4{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    color: white;  
+    font-size: 15px;
+    text-align: left;
+}
+.mr-queimagen img{
+    width: 260px;
+    height: 260px;
+}
+.mr-proceso2{
+    background-color: #3E967E;
+}
+.mr-proceso2 h3{
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 23px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: center;
+}
+.mr-proceso2 h4{
+    font-family: "Work Sans", sans-serif;
+    font-weight: 530;
+    font-style: normal;
+    color: white;  
+    font-size: 15px;
+    text-align: center;
+    letter-spacing: -1px; 
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.mr-plastico2{
+    padding: 5%;
+    background-color: #3E967E;
+}
+.mr-plastico2 h2{
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: left;
+}
+.mr-multisiclartienda{
+    padding: 5%;
+    height: 40%;
+    background: linear-gradient( 
+        to bottom,
+        rgba(0,0,0,0),
+        rgba(0,0,0,0.7)), url("../images/multisiclartienda.png");
+    height: 40%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.mr-multisiclartienda h2{
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 25px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: center;
+}
+.mr-pasos{
+    text-align: center;
+}
+/*ESTILOS TABLETA */
+@media screen and (min-width: 768px){
+    .mr-multiciclar h1 {
+        font-size: 55px;
+        text-align: left;
+        margin: 2%;
+        padding-left: 3%;
+    }
+    .mr-quetexto h2{
+        margin-top: 6%;
+        margin-bottom: 6%;
+        font-size: 40px;
+        text-align: left;
+    }
+    .mr-quetexto h3{
+        margin: 2%;
+        font-size: 23px;
+        text-align: left;
+    }
+    .mr-quetexto h4{
+        margin: 2%;
+        font-size: 20px;
+        text-align: left;
+    }
+    .mr-queimagen{
+        width: 320px;
+        height: 320px;
+    }
+    .mr-quesignifica{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(1, 1fr);
+        grid-column-gap: 3px;
+        grid-row-gap: 3px; 
+    }
+    .mr-proceso2{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-column-gap: 3px;
+        grid-row-gap: 3px; 
+    }
+    .mr-plastico2 h2{
+        font-size: 40px;
+        text-align: left;
+    }
+    .mr-tarjetaproceso h3{
+        font-size: 23px;
+    }
+    .mr-tarjetaproceso h4{
+        font-size: 20px;
+    }
+}
+
+
+/*ESTILOS COMPUTADOR */
+@media screen and (min-width:1200px){
+    .mr-multiciclar h1 {
+        font-size: 100px;
+        text-align: left;
+        margin: 2%;
+        padding-left: 3%;
+    }
+    .mr-quetexto h2{
+        margin-top: 6%;
+        margin-bottom: 6%;
+        font-size: 70px;
+        text-align: left;
+    }
+    .mr-quetexto h3{
+        margin: 2%;
+        font-size: 40px;
+        text-align: left;
+    }
+    .mr-quetexto h4{
+        margin: 2%;
+        font-size: 30px;
+        text-align: left;
+        margin-bottom: 8%;
+    }
+    .mr-queimagen img{
+        width: 420px;
+        height: 420px;
+    }
+    .mr-quesignifica{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(1, 1fr);
+        grid-column-gap: 3px;
+        grid-row-gap: 3px; 
+    }
+    .mr-proceso2{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        grid-column-gap: 3px;
+        grid-row-gap: 3px; 
+    }
+    .mr-plastico2 h2{
+        font-size: 70px;
+        text-align: left;
+    }
+    .mr-tarjetaproceso h3{
+        font-size: 40px;
+    }
+    .mr-tarjetaproceso h4{
+        font-size: 30px;
+    } 
+    .mr-tarjetaproceso img{
+        width: 300px;
+        height: 300px;
+    }
+    .mr-multisiclartienda h2{
+        font-size: 70px;
+    }
+}
+
+
+/*COLLECION DE ROPA */
+.general-ropa{
+    background-color: #F9EE04;
+    padding: 20px;
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.cabezotes-ropa h1{
+    color: black;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 35px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: left;
+    margin-bottom: 0;
+}
+
+.cabezotes-ropa h4{
+    color: black;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    font-style: normal;
+    letter-spacing: 5px;
+    text-align: left;
+    margin-top: 0;
+
+}
+
+.general-banner-ropa img{
+    width: 100%;
+    margin: 0;
+    
+}
+
+.h3-1{
+    background-color: #F9EE04;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-left: 150px;
+    margin-top: -23px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: "Staatliches", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    letter-spacing: 1px;
+    position: absolute;
+}
+
+.h3-2{
+    display: none;
+}
+
+
+
+
+.banner-ropa .contenedor{
+    width: 100%;
+}
+
+section.general-banner-ropa .contenedor{
+    width: 100%;
+}
+
+.superior-ropa{
+display: block;
+justify-content: space-between;
+align-items: center;
+margin-left: 40px;
+margin-bottom: 55px;
+
+}
+
+.titulo-ropa h2{
+    color: #F9EE04;
+    font-family: "Staatliches", sans-serif;
+    font-size: 35px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-top: 55px;
+}
+
+.btn-opciones a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 14px;
+    background-color: white;
+    padding: 4px 4px ;
+    padding-left: 20px;
+    padding-right: 25px;
+    border-radius: 25px;
+    font-weight: 300;
+
+}
+
+.btn-opciones a:hover{
+    background-color: #CECECE;
+}
+
+.tarjeta-ropa{
+    background-color: #CECECE;
+    width: 80%;
+    height: auto;
+    border-radius: 20px;
+    padding: 10px;
+    padding-bottom: 20px;
+    margin-left: -3px;
+    margin-bottom: 25px;
+    
+}
+
+.tarjeta-ropa h3{
+    font-family: "Work Sans", sans-serif;
+    font-size: 26px;    
+    font-style: normal;
+    font-weight: 700;
+    color: black;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    margin-left: 2px;
+}
+
+.tarjeta-ropa h4{
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 18px;    
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    margin-top: -10px;
+    margin-bottom: 30px;
+    margin-left: 2px;
+}
+
+.tarjeta-ropa img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.caja-ropa{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 8px;
+    align-content: center;
+    justify-content: center;
+    margin-left: 45px;
+    margin-top: 30px;
+
+}
+
+.tarjeta-ropa a{
+    width: 100%;
+    text-decoration: none;
+    border: 2px solid black;
+    background-color: #F9EE04;
+    padding: 8px 86px;
+    border-radius: 15px;
+    text-align: center;
+    justify-content: center;
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 16px;    
+    font-style: normal;
+    font-weight: 700;
+    color: black;
+    margin: auto;
+}
+
+
+/*ESTILOS TABLETA */
+@media screen and (min-width: 768px){
+    .contenedor {
+        width: 80%;
+    }
+    .articulos-ropa{
+        object-position: center;
+    }
+    .caja-ropa{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0;
+        margin-left:30px;
+        margin-right: 0;
+        margin-bottom: px;
+    }
+
+    .tarjeta-ropa{
+        width: 85%;
+    }
+
+    .general-ropa{
+        background-color: #F9EE04;
+        padding: 20px;
+        margin: 0;
+        justify-content: left;
+    }
+    
+    
+    .cabezotes-ropa h1{
+        font-size: 35px;
+        font-style: normal;
+    }
+    
+    .cabezotes-ropa h4{
+        font-size: 15px;
+    }
+    
+    .h3-1{
+        background-color: #F9EE04;
+        border: 1px solid black;
+        border-radius: 10px;
+        margin-left: 115px;
+        margin-top: -23px;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        padding-left: 40px;
+        padding-right: 40px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 20px;
+        letter-spacing: 1px;
+        position: absolute;
+    }
+    
+    .h3-2{
+        display: block;
+        background-color: #F9EE04;
+        border: 1px solid black;
+        border-radius: 10px;
+        margin-left: 470px;
+        margin-top: -23px;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        padding-left: 20px;
+        padding-right: 20px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 20px;
+        letter-spacing: 1px;
+        position: absolute;
+    }
+    
+    .superior-ropa{
+    display: block;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 30px;
+    margin-bottom: 55px;
+    }
+    
+    .titulo-ropa h2{
+        color: #F9EE04;
+        font-family: "Staatliches", sans-serif;
+        font-size: 45px;
+        font-weight: 400;
+        margin-bottom: 10px;
+        margin-top: 55px;
+    }
+    
+    .btn-opciones a {
+        text-decoration: none;
+        color: black;
+        border: 1px solid black;
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 20px;
+        background-color: white;
+        padding: 4px 4px ;
+        padding-left: 20px;
+        padding-right: 25px;
+        border-radius: 25px;
+        font-weight: 300;
+    
+    }
+    
+    .tarjeta-ropa{
+        background-color: #CECECE;
+        width: 80%;
+        height: auto;
+        border-radius: 20px;
+        padding: 10px;
+        padding-bottom: 20px;
+        margin-left: 3px;
+        margin-bottom: 25px;
+        
+    }
+    
+    .tarjeta-ropa h3{
+        font-family: "Work Sans", sans-serif;
+        font-size: 26px;    
+        font-style: normal;
+        font-weight: 700;
+        color: black;
+        margin-top: 20px;
+        margin-bottom: 12px;
+        margin-left: 2px;
+    }
+    
+    .tarjeta-ropa h4{
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 20px;    
+        font-style: normal;
+        font-weight: 400;
+        color: black;
+        margin-top: -10px;
+        margin-bottom: 30px;
+        margin-left: 2px;
+    }
+    
+    .tarjeta-ropa img{
+        width: 100%;
+        border-radius: 20px;
+    }
+    
+    .tarjeta-ropa a{
+        width: 100%;
+        text-decoration: none;
+        border: 2px solid black;
+        background-color: #F9EE04;
+        padding: 8px 46px;
+        border-radius: 15px;
+        text-align: center;
+        justify-content: center;
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 16px;    
+        font-style: normal;
+        font-weight: 700;
+        color: black;
+        margin: auto;
+    }
+    
+}
+
+
+/*ESTILOS COMPUTADOR */
+@media screen and (min-width:1200px){
+    .contenedor{
+        width: 70%;
+    }
+
+    .articulos-ropa{
+        width: 100%;
+        margin-left: 0px;
+    }
+    .caja-ropa{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin-left: 40px;
+        margin-right: px;
+        width: 100%;
+    }
+
+    .superior-ropa{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-left: 50px;
+        margin-bottom: 55px;
+        align-content: center;
+    }
+
+    .tarjeta-ropa{
+        width: 90%;
+    }
+
+    .tarjeta-ropa{
+        width: 85%;
+    }
+
+    .general-ropa{
+        background-color: #F9EE04;
+        padding: 20px;
+        margin: 0;
+        justify-content: left;
+    }
+    
+    
+    .cabezotes-ropa h1{
+        font-size: 80px;
+        font-style: normal;
+    }
+    
+    .cabezotes-ropa h4{
+        font-size: 40px;
+    }
+    
+    .h3-1{
+        background-color: #F9EE04;
+        border: 3px solid black;
+        border-radius: 20px;
+        margin-left: 250px;
+        margin-top: -40px;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        padding-left: 40px;
+        padding-right: 40px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 45px;
+        letter-spacing: 1px;
+        position: absolute;
+    }
+    
+    .h3-2{
+        display: block;
+        background-color: #F9EE04;
+        border: 3px solid black;
+        border-radius: 20px;
+        margin-left: 870px;
+        margin-top: -40px;
+        padding-top: 4px;
+        padding-bottom: 4px;
+        padding-left: 20px;
+        padding-right: 20px;
+        font-family: "Staatliches", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 45px;
+        letter-spacing: 1px;
+        position: absolute;
+    }
+    
+    
+    .titulo-ropa h2{
+        color: #F9EE04;
+        font-family: "Staatliches", sans-serif;
+        font-size: 75px;
+        font-weight: 400;
+        margin-bottom: 10px;
+        margin-top: 90px;
+    }
+    
+    .btn-opciones a {
+        font-size: 28px;
+        background-color: white;
+        padding-left: 20px;
+        padding-right: 25px;
+        border-radius: 25px;
+        margin-right: 38px;
+    }
+
+    .btn-opciones {
+        margin-top: 75px;
+    }
+    
+    .tarjeta-ropa{
+        background-color: #CECECE;
+        width: 80%;
+        height: auto;
+        border-radius: 20px;
+        padding: 10px;
+        padding-bottom: 20px;
+        margin-left: 3px;
+        margin-bottom: 25px;
+        
+    }
+
+    .superior-ropa h2 a{
+        align-items: center;
+    }
+    
+    .tarjeta-ropa h3{
+        font-family: "Work Sans", sans-serif;
+        font-size: 30px;    
+        font-style: normal;
+        font-weight: 700;
+        color: black;
+        margin-top: 20px;
+        margin-bottom: 12px;
+        margin-left: 2px;
+    }
+    
+    .tarjeta-ropa h4{
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 24px;    
+        font-style: normal;
+        font-weight: 400;
+        color: black;
+        margin-top: -10px;
+        margin-bottom: 30px;
+        margin-left: 2px;
+    }
+    
+    .tarjeta-ropa img{
+        width: 100%;
+        border-radius: 20px;
+    }
+    
+    .tarjeta-ropa a{
+        width: 100%;
+        text-decoration: none;
+        border: 2px solid black;
+        background-color: #F9EE04;
+        padding: 8px 33px;
+        border-radius: 15px;
+        text-align: center;
+        justify-content: center;
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 22px;    
+        font-style: normal;
+        font-weight: 700;
+        color: black;
+        margin: auto;
+    }
+
+    .tarjeta-ropa a:hover{
+        background-color: #CECECE;
+        color: white;
+    }
+
+}
+
+/*---------ESTILOS CELULAR SERGIO---------------*/
+/*ESTILOS BANNER PRINCIPIO (CELULAR)*/
+.banner-general {
+    position: relative;
+}
+
+.general-banner img{
+    width: 100%; 
+    height: auto; 
+    display: block; 
+    margin: 0 auto;
+}
+
+.btn-banner {
+    position: absolute; 
+    bottom: 20px; 
+    left: 50%; 
+    transform: translateX(-50%); 
+    z-index: 1; 
+}
+
+.btn-banner a {
+    text-decoration: none;
+    color: #FFF38A;
+    border: 3px solid #FFF38A;
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 6px 15px;
+    border-radius: 25px;
+}
+
+.btn-banner a:hover{
+    background-color: #3E967E;
+}
+/*ESTILOS BANNER PRINCIPIO (CELULAR)*/
+
+/*ESTILOS PRODUCTO DESTACADO (CELULAR)*/
+.caja-producto-destacado {
+    background-color: #FFF38A;
+    height: 700px;
+}
+
+.imagen-producto-destacado img{
+    width: 100%;
+}
+
+.titulo-producto-destacado h2{
+    color: #F26419;
+    font-family: "Staatliches", sans-serif;
+    font-size: 60px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    text-align: center;
+    letter-spacing: 5px;
+}
+
+.titulo-producto-destacado h4{
+    color: #F26419;
+    font-family: "Staatliches", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin-bottom: 0;
+    text-align: center;
+    letter-spacing: 5px;
+}
+
+.subtitulo-prod-des h4{
+    color: #F26419;
+    font-family: "Work Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-left: 90px;
+    margin-right: 90px;
+    text-align: center;
+}
+
+.btn-producto-destacado {
+    margin-left: 160px;
+    margin-top: 40px;
+}
+
+.btn-producto-destacado a {
+    text-decoration: none;
+    color: black;
+    background-color: #F26419;
+    border: 3px solid black;
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 6px 15px 6px 15px;
+    border-radius: 25px;
+    margin-top: 10px;
+}
+
+.btn-producto-destacado a:hover{
+    background-color: #3E967E;
+}
+/*ESTILOS PRODUCTO DESTACADO (CELULAR)*/
+
+/*ESTILOS OPINIONES DESTACADAS (CELULAR)*/
+
+.caja-opinion-destacada {
+    background-color: #1232CA;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.titulo-opinion-destacada h2{
+    color: white;
+    font-family: "Staatliches", sans-serif;
+    font-size: 45px;
+    font-weight: 400;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.subtitulo-op-des h4{
+    color: white;
+    font-family: "Work Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-left: 90px;
+    margin-right: 90px;
+    text-align: center;
+}
+
+.tarjeta-opinion{
+    background-color: transparent;
+    height: auto;
+    border:white solid 3px;
+    border-radius: 50px;
+    padding: 10px;
+    padding-bottom: 40px;
+    margin-bottom: 25px;
+    
+}
+
+.tarjeta-opinion img{
+    width: 60%;
+    border-radius: 100px;
+    margin-left: 60px;
+    margin-right: 60px;
+    margin-top: 30px;
+}
+
+.caja-opinion{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 8px;
+    align-content: center;
+    justify-content: center;
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-top: 30px;
+
+}
+
+.tarjeta-opinion a{
+    width: 100%;
+    text-decoration: none;
+    border: 2px solid black;
+    background-color: #3E967E;
+    padding: 15px 50px;
+    border-radius: 15px;
+    text-align: center;
+    justify-content: center;
+    font-family: "Work Sans", sans-serif; 
+    font-size: 16px;    
+    font-style: normal;
+    font-weight: 700;
+    color: black;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.tarjeta-opinion h5{
+    font-family: "Work Sans", sans-serif; 
+    font-size: 12px;    
+    font-style: normal;
+    font-weight: 700;
+    color: white;
+    margin-top: 25px;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+
+.tarjeta-opinion h4{
+    font-family: "Work Sans", sans-serif; 
+    font-size: 14px;    
+    font-style: normal;
+    font-weight: 400;
+    color: white;
+    text-align: center;
+    margin: 10px 35px 20px 35px;
+}
+
+.estrellas {
+    margin: 20px 115px 20px 115px;
+}
+
+.tarjeta-opinion i{
+    font-size: 14px;    
+    color: #FCE801;
+    text-align: center;
+}
+
+.tarjeta-opinion a:hover{
+    background-color: #CECECE;
+    color: white;
+}
+
+/*ESTILOS OPINIONES DESTACADAS (CELULAR)*/
+
+/*ESTILOS PRODUCTOS (CELULAR)*/
+
+.general-earcuffs{
+    background-color: #FF5800;
+    padding: 20px;
+    margin: 0;
+}
+
+.general-cuelga_gafas{
+    background-color: #6892FE;
+    padding: 20px;
+    margin: 0;
+}
+
+.cabezotes-productos h3{
+    color: black;
+    font-family: "Staatliches", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    text-align: center;
+    letter-spacing: 10px; 
+}
+
+.cabezotes-productos h1{
+    color: black;
+    font-family: "Staatliches", sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    text-align: center;
+    letter-spacing: 10px; 
+}
+
+.general-banner-productos img {
+    width: 110%;
+    height: auto;
+    display: block;
+    margin: 0 0 0 -15px;
+}
+
+
+.superior-productos {
+    display: block;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.titulo-earcuffs h2{
+    color: #F26419;
+    font-family: "Staatliches", sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.titulo-home h2{
+    color: #3E967E;
+    font-family: "Staatliches", sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.titulo-cuelga_gafas h2{
+    color: #1232CA;
+    font-family: "Staatliches", sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+
+.btn-opciones {
+    margin-left: 160px;
+    margin-top: 20px;
+}
+
+.btn-opciones a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 14px;
+    background-color: white;
+    padding: 8px 8px;
+    border-radius: 25px;
+    margin-bottom: 50px;
+
+}
+
+.btn-opciones a:hover{
+    background-color: #CECECE;
+}
+
+.caja-productos{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 8px;
+    align-content: center;
+    justify-content: center;
+    margin-left: 60px;
+    margin-top: 30px;
+}
+
+.caja-productos-home{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 8px;
+    align-content: center;
+    justify-content: center;
+    margin-left: 60px;
+    margin-top: 30px;
+}
+
+.tarjeta-productos{
+    background-color: #CECECE;
+    width: 80%;
+    height: auto;
+    border-radius: 20px;
+    padding: 10px;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+.tarjeta-productos img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.tarjeta-productos a{
+    width: 100%;
+    text-decoration: none;
+    border: 2px solid black;
+    background-color: #3E967E;
+    padding: 8px 72px;
+    border-radius: 15px;
+    text-align: center;
+    justify-content: center;
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 16px;    
+    font-style: normal;
+    font-weight: 700;
+    color: black;
+    margin: auto;
+}
+
+.tarjeta-productos h3{
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 26px;    
+    font-style: normal;
+    font-weight: 700;
+    color: black;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    margin-left: 2px;
+    text-align: left;
+}
+
+
+.tarjeta-productos h4{
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 18px;    
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    text-align: left;
+    margin-left: 2px;
+}
+
+.tarjeta-productos a:hover{
+    background-color: #CECECE;
+    color: white;
+}
+/*ESTILOS PRODUCTOS (CELULAR)*/
+
+/*ESTILOS COMBO (CELULAR)*/
+.tarjeta-combo i{
+    width: 100%;
+    text-decoration: none;
+    background-color: #FCE801;
+    padding: 15px 1px;
+    border-radius: 50px;
+    text-align: center;
+    justify-content: center;
+    font-size: 25px;    
+    font-style: normal;
+    color: black;
+    margin-top: 25px;
+}
+
+
+.contenedor-combo {
+    margin: 0;
+    padding-bottom: 30px;
+    background-color: #FF5800;
+}
+
+.contenedor-monerías {
+    margin: 0;
+    padding-bottom: 30px;
+    background-color: #3E967E;
+}
+
+.superior-combo {
+    display: block;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.titulo-earcuffs-combo h2{
+    color: black;
+    font-family: "Staatliches", sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-top: 0;
+    padding-top: 25px;
+    text-align: center;
+}
+
+.subtitulo h4{
+    color: black;
+    font-family: "Work Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    margin-left: 90px;
+    margin-right: 90px;
+    text-align: center;
+}
+
+.tarjeta-combo{
+    background-color: white;
+    height: auto;
+    border-radius: 20px;
+    padding: 10px;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    
+}
+
+.tarjeta-combo img{
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.caja-combo{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 8px;
+    align-content: center;
+    justify-content: center;
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-top: 30px;
+
+}
+
+.tarjeta-combo a{
+    width: 100%;
+    text-decoration: none;
+    padding: 15px 5px;
+    text-align: left;
+    justify-content: left;
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 16px;    
+    font-style: normal;
+    font-weight: 700;
+    color: #F26419;
+}
+
+
+.tarjeta-combo h3{
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 48px;    
+    font-style: normal;
+    font-weight: 400;
+    color: black;
+    margin-top: 50px;
+    margin-bottom: 0;
+    margin-left: 10px;
+    text-align: left;
+}
+
+.tarjeta-combo p {
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 14px;    
+    font-style: normal;
+    font-weight: 500;
+    color: black;
+    margin-top: 25px;
+    margin-left: 15px;
+    margin-bottom: 0;
+    text-align: left;
+    white-space: normal;
+}
+
+.tarjeta-combo h4{
+    font-family: "Work Sans", sans-serif; ;
+    font-size: 18px;    
+    font-style: normal;
+    font-weight: 600;
+    color: #F26419;
+    margin-top: 10px;
+    margin-left: 10px;
+    text-align: left;
+    text-decoration: underline;
+}
+
+.tarjeta-combo a:hover{
+    background-color: #CECECE;
+    color: white;
+}
+/*ESTILOS COMBO (CELULAR)*/
+
+/*ESTILOS PODCAST (CELULAR)*/
+
+.contenedor-tachalo {
+    background-color: black;
+}
+
+
+.tachalo-logo img {
+    width: 50%;
+    align-items: center;
+    padding-left: 120px;
+    padding-right: 120px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.titulo-podcast {
+    padding: 50px 0 50px 0;
+}
+
+.titulo-podcast h2{
+    color: #FCE801;
+    font-family: "Staatliches", sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 0px;
+    text-align: center;
+    letter-spacing: 5px;
+    text-decoration: none;
+}
+
+.titulo-podcast h4{
+    color: #FCE801;
+    font-family: "Staatliches", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 0;
+    text-align: center;
+    letter-spacing: 1px;
+    text-decoration: none;
+    margin-top: 0;
+}
+/*ESTILOS PODCAST (CELULAR)*/
+/*---------ESTILOS CELULAR SERGIO---------------*/
+
+
+/*---------ESTILOS TABLET SERGIO---------------*/
+@media screen and (min-width: 768px) {
+    .contenedor {
+        width: 80%;
+        margin: auto;
+    }
+    
+    .tarjeta-combo img{
+        width: 100%;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+    
+    .titulo-cuelga_gafas h2{
+        color: #1232CA;
+        font-family: "Staatliches", sans-serif;
+        font-size: 35px;
+        font-weight: 400;
+        margin-bottom: 10px;
+        margin-top: 25px;
+        text-align: left;
+    }
+    
+    .tarjeta-productos{
+        background-color: #CECECE;
+        width: 80%;
+        height: auto;
+        border-radius: 20px;
+        padding: 10px;
+        padding-bottom: 20px;
+        margin-left: 3px;
+        margin-bottom: 25px;
+        
+    }
+    
+    .tarjeta-productos a{
+        width: 100%;
+        text-decoration: none;
+        border: 2px solid black;
+        background-color: #3E967E;
+        padding: 8px 49px;
+        border-radius: 15px;
+        text-align: center;
+        justify-content: center;
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 16px;    
+        font-style: normal;
+        font-weight: 700;
+        color: black;
+        margin: auto;
+    }
+    
+    .titulo-home h2 {
+        font-size: 45px;
+        padding-left: 270px;
+    }
+    
+    .caja-productos-home{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0;
+        margin-left: 35px;
+        margin-right: 35px;
+    }
+    
+    /*ESTILOS PRODUCTOS DESTACADOS */
+    .caja-producto-destacado {
+        padding-bottom: 200px;
+    }
+    .imagen-producto-destacado img {
+        width: 100%;
+    }
+    
+    .btn-producto-destacado {
+        margin-left: 305px;
+    }
+    /*ESTILOS PRODUCTOS DESTACADOS */
+    
+    /*ESTILOS OPINIONES DESTACADAS */
+    .caja-opinion-destacada {
+        padding: 0 0 40px 0;
+    }
+     .caja-opinion {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px; 
+        margin-left: 120px; 
+        margin-right: 120px;
+    }
+    
+    .tarjeta-opinion i {
+        padding-left: 5px;
+        display: inline;
+    }
+    
+    .tarjeta-opinion>:last-child {
+        display: none;
+    }
+    
+    .estrellas {
+        align-items: center;
+        padding-left: 1px;
+    }
+    
+    .tarjeta-opinion img {
+        border-radius: 200px;
+        margin-left: 70px;
+    }
+    
+    .titulo-opinion-destacada h2 {
+        padding-top: 50px;
+    }
+    
+    /*ESTILOS OPINIONES DESTACADAS */
+    
+    
+    /*ESTILOS COMBOS*/
+    .caja-combo {
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 20px; 
+        margin-left: 40px; 
+        margin-right: 40px;
+    }
+    
+    .caja-combo {
+        margin: 0 60px 0 70px;
+    }
+    
+    .titulo-earcuffs-combo h2{
+        text-align: center;
+        padding-left: 0px;
+    }
+    
+    .subtitulo h4 {
+        font-size: 18px;
+        text-align: center;
+        margin-bottom: 50px;
+    }
+    /*ESTILOS COMBOS*/
+    
+    /*ESTILOS PRODUCTOS*/
+    .contenedor {
+        width: 80%;
+    }
+    
+    .general-banner-productos {
+        width: 125%;
+        margin-left: -7%;
+    }
+    
+    .caja-productos{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0;
+        margin-left: 35px;
+        margin-right: 35px;
+    
+    }
+    
+    .tarjeta-productos h3{
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 26px;    
+        font-style: normal;
+        font-weight: 700;
+        color: black;
+        margin-top: 25px;
+        margin-bottom: 0;
+        margin-left: 2px;
+        text-align: left;
+    }
+    
+    
+    .tarjeta-productos h4{
+        font-family: "Work Sans", sans-serif; ;
+        font-size: 20px;    
+        font-style: normal;
+        font-weight: 400;
+        color: black;
+        margin-bottom: 20px;
+        margin-left: 2px;
+        margin-top: 10px;
+        text-align: left;
+    }
+    
+    .general-banner-productos img{
+        width: 100%;
+        margin-left: -4.5%;
+    }
+    
+    .tarjeta-productos{
+        width: 85%;
+    }
+    
+    .superior-productos{
+        display: flex;
+    }
+    /*ESTILOS PRODUCTOS*/
+    
+    /*ESTILOS TÁCHALO*/
+    .tachalo-logo img {
+        padding-left: 180px;
+    }
+    /*ESTILOS TÁCHALO*/
+}
+/*---------ESTILOS TABLET SERGIO---------------*/
+
+/*---------ESTILOS PC SERGIO---------------*/
+@media screen and (min-width: 1440px) {
+    .btn-banner a {
+        border: 5px solid #FFF38A;
+        font-size: 32px;
+    }
+
+    /*ESTILOS COMBO (PC)*/
+    .superior-combo {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 30px;
+    }
+    .caja-combo {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+        margin-left: 150px;
+        margin-right: 150px;
+    }
+
+    .tarjeta-combo {
+        width: 250px;
+    }
+
+    .subtitulo h4 {
+        text-align: left;
+        margin-right: 125px;
+        margin-bottom: 0;
+        margin-top: 35px;
+        font-size: 20px;
+    }
+
+    .tarjeta-combo h3 {
+        font-size: 40px;
+        margin-left: 5px;
+    }
+    .tarjeta-combo a{
+        padding: 15px 1px;
+    }
+
+    .titulo-earcuffs-combo h2{
+        text-align: left;
+        font-size: 60px;
+        padding-top: 45px;
+        padding-left: 120px;
+    }
+    /*ESTILOS COMBO (PC)*/
+
+    /*ESTILOS PRODUCTO DESTACADO (PC)*/
+    .caja-producto-destacado {
+        display: flex;
+    }
+
+    .contenido-producto-destacado {
+        padding-top: 150px;
+        padding-left: 500px;
+    }
+
+    .imagen-producto-destacado {
+        width: 900px;
+    }
+
+    .btn-producto-destacado {
+        text-align: left;
+        margin-top: 40px;
+    }
+
+    .imagen-producto-destacado img{
+        width: 179%;
+    }
+
+    .titulo-producto-destacado h2 {
+        font-size: 102px;
+        text-align: left;
+        margin-top: 0px;
+    }
+
+    .titulo-producto-destacado h4 {
+        font-size: 32px;
+        text-align: left;
+    }
+
+    .subtitulo-prod-des h4{
+        text-align: left;
+        margin-left: 0;
+    }
+
+    .conteido-producto-destacado {
+        flex: 1;
+        display: flex; 
+        flex-direction: column; 
+        justify-content: center; 
+        padding: 0 40px;
+    }
+    /*ESTILOS PRODUCTO DESTACADO (PC)*/
+
+    /*ESTILOS OPINIONES DESTACADAS (PC)*/
+    .contenido-opinion-destacada {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .subtitulo-op-des h4 {
+        text-align: left;
+        margin-right: 125px;
+        margin-bottom: 0;
+        margin-top: 35px;
+        font-size: 20px;
+    }
+
+    .tarjeta-combo h3 {
+        font-size: 40px;
+        margin-left: 5px;
+    }
+    .tarjeta-combo a{
+        padding: 15px 1px;
+    }
+
+    .titulo-opinion-destacada h2{
+        text-align: left;
+        font-size: 60px;
+        padding-top: 45px;
+        padding-left: 120px;
+    }
+    /*ESTILOS OPINIONES DESTACADAS (PC)*/
+
+    /*ESTILOS PRODUCTOS*/
+    .contenedor{
+        width: 85%;
+    }
+
+    .contenedor-home{
+        width: 85%;
+        margin-left: 100px;
+    }
+
+    .cabezotes-productos h1{
+        font-size: 80px;
+    }
+
+    .general-banner-productos {
+        width: 120%;
+        margin-left: -8%;
+    }
+
+    .titulo-earcuffs h2 {
+        text-align: left;
+        font-size: 60px;
+        padding-top: 30px;
+        padding-left: 10px;
+        padding-bottom: 30px;
+    }
+
+    .caja-productos{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 50px;
+        margin-left: 12px;
+    }
+
+    .articulos-productos {
+        padding-bottom: 0px;
+    }
+
+    .caja-productos-home{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 50px;
+        margin-bottom: 60px;
+    }
+
+    .titulo-home h2{
+        text-align: left;
+        font-size: 60px;
+        padding-top: 30px;
+        padding-left: 10px;
+        padding-bottom: 30px;
+    }
+
+    .titulo-cuelga_gafas h2 {
+        text-align: left;
+        font-size: 60px;
+        padding-top: 30px;
+        padding-left: 10px;
+        padding-bottom: 30px;
+    }
+
+    .superior-productos{
+        display: flex;
+    }
+
+    .tarjeta-productos{
+        width: 100%;
+    }
+    /*ESTILOS PRODUCTOS (PC)*/
+
+    /*ESTILOS OPINIÓN DESTACADA (PC)*/
+    .caja-opinion-destacada {
+        padding: 0 0 40px 0;
+    }
+    
+    .caja-opinion {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px; 
+        margin-left: 120px; 
+        margin-right: 120px;
+    }
+
+    .tarjeta-opinion i {
+        padding-left: 5px;
+    }
+
+    .estrellas {
+        align-items: center;
+        padding-left: 1px;
+    }
+
+    .tarjeta-opinion img {
+        border-radius: 200px;
+        margin-left: 70px;
+    }
+    /*ESTILOS OPINIÓN DESTACADA (PC)*/
+
+    /*ESTILOS TACHALO (PC)*/
+    .contenedor-tachalo {
+        display: flex; 
+        justify-content: space-between; 
+        align-items: center; 
+        padding: 50px 0 50px 150px; 
+    }
+
+    .caja-tachalo {
+        display: flex; 
+        align-items: center; 
+    }
+
+    .titulo-podcast {
+        text-align: center;
+        flex: 1; /
+    }
+
+    .tachalo-logo img {
+        width: 100%; 
+        display: block; 
+        margin: 0 auto; 
+    }
+
+    .titulo-podcast h2 {
+        font-size: 40px;
+        font-weight: 400;
+        margin: 0; 
+        letter-spacing: 5px;
+    }
+
+    .titulo-podcast h4 {
+        font-size: 20px;
+        font-weight: 400;
+        margin: 0; 
+        letter-spacing: 1px;
+    }
+    /*ESTILOS TACHALO (PC)*/
+}
+/*---------ESTILOS PC SERGIO---------------*/
+
+
